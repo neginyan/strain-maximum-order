@@ -8,7 +8,7 @@ authors:
     orcid: "https://orcid.org/0009-0002-7098-970X"
 license: MIT
 repository-code: "https://github.com/neginyan/strain-maximum-order"
-# doi: "10.5281/zenodo.XXXXXXX"   # to be added after the Zenodo release
+doi: "10.5281/zenodo.25153545"
 keywords:
   - coarse-grained entropy
   - arrow of time
@@ -16,3 +16,15 @@ keywords:
   - de Bruijn identity
   - Hamiltonian flow
   - interval arithmetic
+preferred-citation:
+  type: article
+  title: "The order of the strain maximum decides how closely Gaussian coarse-graining can approach the maximal strain rate"
+  authors:
+    - family-names: Namba
+      given-names: Taishi
+      affiliation: "Independent Researcher, Atsugi, Kanagawa, Japan"
+      orcid: "https://orcid.org/0009-0002-7098-970X"
+  doi: "10.5281/zenodo.25153690"
+  year: 2026
+  publisher:
+    name: Zenodo

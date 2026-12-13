@@ -1,11 +1,11 @@
 # The order of the strain maximum decides how closely Gaussian coarse-graining can approach the maximal strain rate
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25153690.svg)](https://doi.org/10.5281/zenodo.25153690)
 [![verify](https://github.com/neginyan/strain-maximum-order/actions/workflows/verify.yml/badge.svg)](https://github.com/neginyan/strain-maximum-order/actions/workflows/verify.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Verification code for the paper by **Taishi Namba** (Independent Researcher, Atsugi, Kanagawa, Japan).
-Paper (all versions): doi:[10.5281/zenodo.XXXXXXX](https://doi.org/10.5281/zenodo.XXXXXXX) <!-- AUTHOR: concept DOI of the paper -->
+Paper (all versions): doi:[10.5281/zenodo.25153690](https://doi.org/10.5281/zenodo.25153690). Code (all versions): doi:[10.5281/zenodo.25153545](https://doi.org/10.5281/zenodo.25153545).
 
 ## What the paper proves
 
@@ -13,7 +13,7 @@ A one-degree-of-freedom Hamiltonian flow is observed through isotropic Gaussian 
 By de Bruijn's identity, the coarse-grained entropy does not decrease exactly when the resolution is coarsened at least at the
 critical rate R, and the *resolution gap* g = (κ_max − R)/σ measures how closely a state can bring R to the maximal strain rate κ_max.
 
-* For a maximum of the strain rate of order n, **every** state with a bounded position variance has
+* For a maximum of the strain rate of order n, **every** state with finite second moments and a bounded position variance has
   g ≥ c σ^((n−2)/(n+2)) / (ln(1/σ) + C′)^(n/(n+2)) for σ ≤ σ₀ (Theorems 5 and 6).
 * States that carry a ripple localized in a narrow band around the point of maximal strain have
   g ≤ C σ^((n−2)/(n+2)) / (ln(1/σ) − C″)^(n/(n+2)) (Theorem 8): the law is determined from both sides, in the power of σ
