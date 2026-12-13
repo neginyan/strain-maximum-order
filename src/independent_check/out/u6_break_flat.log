@@ -1,0 +1,11 @@
+T  rem     flat      sigma=7.9e-10   220 evals    29 s | lemma4 1.08e-10  CS 0.00  L10 0.01  R' 0.05  |E2+R'|/Gamma 1.42e-19  J/J0 1.01e+04  outside  g/bound 7.121e+14  sJg/((1-d)Gamma) 1.33333
+T  gap     flat      sigma=7.9e-10   220 evals    20 s | lemma4 5.74e-12  CS 0.00  L10 0.01  R' 0.01  |E2+R'|/Gamma 9.31e-22  J/J0 9e+03  outside  g/bound 4.852e+14  sJg/((1-d)Gamma) 1.33333
+T  lemma4  flat      sigma=7.9e-10   220 evals    28 s | lemma4 1.13e-10  CS 0.00  L10 0.01  R' 0.04  |E2+R'|/Gamma 1.3e-19  J/J0 1.08e+04  outside  g/bound 6.576e+14  sJg/((1-d)Gamma) 1.33333
+S  rem     flat      sigma=7.9e-10   220 evals     5 s | lemma4 1.34e-25  CS 0.00  L10 0.19  R' 0.00  |E2+R'|/Gamma 5.14e-34  J/J0 6.12e+04  outside  g/bound 9.2e+13  sJg/((1-d)Gamma) 1.33333
+P  rem     flat      sigma=7.9e-10   220 evals    12 s | lemma4 6.17e-12  CS 0.00  L10 0.06  R' 0.00  |E2+R'|/Gamma 1.67e-20  J/J0 1.03e+04  outside  g/bound 4.733e+14  sJg/((1-d)Gamma) 1.33333
+P  gap     flat      sigma=7.9e-10   220 evals    18 s | lemma4 1.79e-18  CS 0.00  L10 0.33  R' 0.00  |E2+R'|/Gamma 7.28e-27  J/J0 1.27e+04  outside  g/bound 4.501e+14  sJg/((1-d)Gamma) 1.33333
+T  lemma4  flat      sigma=1.0e-02   220 evals    27 s | lemma4 0.00132  CS 0.11  L10 0.01  R' 0.04  |E2+R'|/Gamma 2.05e-05  J/J0 1.09e+04  outside  g/bound 1.029e+05  sJg/((1-d)Gamma) 1.33336
+T  rem     flat      sigma=1.0e-02   220 evals    44 s | lemma4 0.00126  CS 0.13  L10 0.01  R' 0.04  |E2+R'|/Gamma 2.14e-05  J/J0 8.89e+03  outside  g/bound 1.031e+05  sJg/((1-d)Gamma) 1.33336
+S  rem     flat      sigma=1.0e-02   220 evals   131 s | lemma4 0.000248  CS 0.00  L10 0.17  R' 0.01  |E2+R'|/Gamma 1.06e-05  J/J0 6.56e+04  outside  g/bound 1.385e+04  sJg/((1-d)Gamma) 1.33332
+P  rem     flat      sigma=1.0e-02   220 evals    16 s | lemma4 0.000219  CS 0.01  L10 0.07  R' 0.01  |E2+R'|/Gamma 6.51e-06  J/J0 1.28e+04  outside  g/bound 7.669e+04  sJg/((1-d)Gamma) 1.33334
+U6 BREAK DONE (332 s)

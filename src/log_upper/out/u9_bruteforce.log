@@ -1,0 +1,7 @@
+pendulum  sig=0.2 r=0.6 k=9.0 h=1.0 tilt=True: g(def)=3.268286873 g(formula)=3.268286900  rel diffs A=2.5e-08 B=1.2e-08 J=1.6e-08 Gamma=2.4e-08 g=8.4e-09
+pendulum  sig=0.12 r=0.4 k=14.0 h=0.5 tilt=True: g(def)=6.082706317 g(formula)=6.082706355  rel diffs A=2.4e-08 B=1.4e-08 J=1.7e-08 Gamma=2.4e-08 g=6.3e-09
+pendulum  sig=0.12 r=0.4 k=14.0 h=0.5 tilt=False: g(def)=5.804716999 g(formula)=5.804717041  rel diffs A=2.4e-08 B=1.3e-08 J=1.7e-08 Gamma=2.4e-08 g=7.2e-09
+flat      sig=0.15 r=0.7 k=11.0 h=1.0 tilt=True: g(def)=2.333232039 g(formula)=2.333232077  rel diffs A=2.6e-08 B=5.6e-09 J=9.1e-09 Gamma=2.6e-08 g=1.7e-08
+order6    sig=0.15 r=0.8 k=10.0 h=0.8 tilt=True: g(def)=2.473143166 g(formula)=2.473143207  rel diffs A=2.7e-08 B=6.1e-09 J=9.8e-09 Gamma=2.6e-08 g=1.6e-08
+flat      sig=0.08 r=0.35 k=20.0 h=1.0 tilt=False: g(def)=2.505715100 g(formula)=2.505715151  rel diffs A=2.6e-08 B=3.1e-09 J=5.4e-09 Gamma=2.6e-08 g=2.1e-08
+largest relative difference: 2.65e-08

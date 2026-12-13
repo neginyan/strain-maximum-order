@@ -1,0 +1,11 @@
+ pot      sigma     | lower bound | g of the ripple state (exact) | bound of Theorem 8 | Gaussian state | comb search | g/lower | rem (sJg-Gamma)/Gamma
+ pendulum 4.1e-5    | 1.919e-02 | 3.5973e-01 | 3.9647e-01 | 1.0000e+00 |    --    | 18.8 | -1.3e-05
+ pendulum 1e-8      | 1.493e-02 | 2.2705e-01 | 2.2750e-01 | 1.0000e+00 | 3.978e-01 | 15.2 | -1.3e-08
+ flat     7.9e-10   | 2.809e-06 | 1.9179e-04 | 1.9857e-04 | 1.1006e-03 |    --    | 68.3 | -6.9e-13
+ flat     1e-10     | 1.334e-06 | 8.7249e-05 | 8.8889e-05 | 5.5260e-04 | 1.329e-04 | 65.4 | -5.3e-14
+ order6   1.3e-15   | 2.191e-11 | 5.4370e-09 | 5.5170e-09 | 4.9511e-08 |    --    | 248.2 | -7.2e-23
+ approach to the asymptotic constant (kappa = 1/ln(1/sigma)):  Gamma/(sigma J) (ln 1/sigma)^q / sigma^p   [limit: K_up]
+ pendulum 1e-10: 0.9120  1e-100: 0.7275   [K_up = 0.7071; delta_u at the last point: 1.0e-48]
+ flat     1e-10: 1.8109  1e-100: 1.0431   [K_up = 0.9828; delta_u at the last point: 1.0e-31]
+ order6   1e-10: 4.6695  1e-100: 1.5049   [K_up = 1.3732; delta_u at the last point: 3.5e-23]
+TABLE DONE

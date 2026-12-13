@@ -1,0 +1,128 @@
+{
+ "rows": [
+  {
+   "pot": "pendulum",
+   "sigma": "4.1e-5",
+   "lower": 0.019188,
+   "g": 0.35973,
+   "bound": 0.39647,
+   "gauss": 1.0,
+   "comb": null,
+   "g_over_lower": 18.75,
+   "rem": -1.35e-05,
+   "delta_u": 0.068,
+   "J": 0.000142
+  },
+  {
+   "pot": "pendulum",
+   "sigma": "1e-8",
+   "lower": 0.014925,
+   "g": 0.22705,
+   "bound": 0.2275,
+   "gauss": 1.0,
+   "comb": 0.39776,
+   "g_over_lower": 15.21,
+   "rem": -1.33e-08,
+   "delta_u": 0.00163,
+   "J": 5.46e-08
+  },
+  {
+   "pot": "flat",
+   "sigma": "7.9e-10",
+   "lower": 2.8088e-06,
+   "g": 0.00019179,
+   "bound": 0.00019857,
+   "gauss": 0.0011006,
+   "comb": null,
+   "g_over_lower": 68.28,
+   "rem": -6.88e-13,
+   "delta_u": 0.0281,
+   "J": 5.55e-06
+  },
+  {
+   "pot": "flat",
+   "sigma": "1e-10",
+   "lower": 1.3335e-06,
+   "g": 8.7249e-05,
+   "bound": 8.8889e-05,
+   "gauss": 0.0005526,
+   "comb": 0.00013292,
+   "g_over_lower": 65.43,
+   "rem": -5.33e-14,
+   "delta_u": 0.0153,
+   "J": 1.54e-06
+  },
+  {
+   "pot": "order6",
+   "sigma": "1.3e-15",
+   "lower": 2.1906e-11,
+   "g": 5.437e-09,
+   "bound": 5.517e-09,
+   "gauss": 4.9511e-08,
+   "comb": null,
+   "g_over_lower": 248.2,
+   "rem": -7.18e-23,
+   "delta_u": 0.0126,
+   "J": 3.96e-07
+  }
+ ],
+ "asymptotic": [
+  {
+   "pot": "pendulum",
+   "values": [
+    {
+     "sigma": "1e-10",
+     "normalized": 0.91196,
+     "delta_u": 0.00017
+    },
+    {
+     "sigma": "1e-100",
+     "normalized": 0.72754,
+     "delta_u": 1.02e-48
+    }
+   ],
+   "K_up": 0.70711
+  },
+  {
+   "pot": "flat",
+   "values": [
+    {
+     "sigma": "1e-10",
+     "normalized": 1.8109,
+     "delta_u": 0.0123
+    },
+    {
+     "sigma": "1e-100",
+     "normalized": 1.0431,
+     "delta_u": 1.01e-31
+    }
+   ],
+   "K_up": 0.98278
+  },
+  {
+   "pot": "order6",
+   "values": [
+    {
+     "sigma": "1e-10",
+     "normalized": 4.6695,
+     "delta_u": 0.0995
+    },
+    {
+     "sigma": "1e-100",
+     "normalized": 1.5049,
+     "delta_u": 3.51e-23
+    }
+   ],
+   "K_up": 1.3732
+  }
+ ],
+ "cited": {
+  "pendulum_sigma0": {
+   "g": 0.35972725,
+   "g_over_lower": 18.747857,
+   "abs_rem": 1.35487e-05
+  },
+  "max_abs_rem_sigma_le_4.5e-4": 1.35487e-05,
+  "flat_1e-10_g": 8.724858e-05
+ }
+}

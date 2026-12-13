@@ -1,0 +1,17 @@
+PASS  Glaeser  V'''^2 <= 2 M4 phi (pointwise, 4 potentials);  wrong version V'''^2 <= M4 phi fails  max_ratio=1  wrong_version_max_ratio=2
+PASS  terrain: C2 = sup V'^2/phi equals 2/c4 for the family (attained at the top)  max_C2_c4_over_2=1  min_C2_c4_over_2=1
+PASS  localised weight of the pendulum (r = 1): psi^2 <= 2 phi, 1 - psi' <= c1 phi (c1 = 13.09), |psi| <= 0.2863  max_psi2_over_phi=2  max_1_minus_dpsi_over_phi=12  max_abs_psi=0.2862
+PASS  flat-top pendulum: V'^2 <= C2 phi^(1/2) with C2 = (1000/243) sqrt(3/8)  max_ratio=2.52  C2=2.52  G1=1.372
+PASS  core identity  sigma E[psi' st_p^2] = 2 sqrt2 E[psi D_p st_w]  (psi = -V'; 52 states x potentials); wrong constant 2 instead of 2 sqrt2  max_rel_defect=5.299e-12  wrong_constant_defect=0.2929
+PASS  core inequality on the lines  E[psi^2 D_p^2] <= S/(1-tau) ln(m/(tau S));  wrong version without the logarithm fails on a comb along p  max_ratio=0.5502  ratio_on_the_p_comb=0.5502  without_the_logarithm_on_mixtures=0.8301  without_the_logarithm_on_the_p_comb=2.652
+PASS  bookkeeping (E1) S_psi <= 2 C2 N0 + G1^2 A,  (E2) A S* <= P2 Gamma^2,  (E3) E[phi st_p^2] <= e3 Gamma,  Gamma >= nu A + N0,  (E4) E[st_p^2] >= (sqrtB - sqrtA)^2/2  E1=0.5595  E2=0.9819  E3=0.8306  Gamma_lower=0.9979  E4_min_ratio=1.13
+PASS  wrong version of (E3) with e3/2 fails (thin line along z at the well)  max_ratio=1.661
+PASS  Theorem U-R  |remainder| <= sigma sqrt(e3 M4 Gamma) + (sqrt15/6) M4 sigma^2 sqrt(Jp)  max_ratio=0.04497
+PASS  Lemma 10 of paper L (W_zz) and the bound on E2 used inside:  |E2| <= (sigma/2)(2 sqrt(M4 N0) + G3 sqrtA) Xi  W_max_ratio=0.5442  E2_max_ratio=0.2099
+PASS  main term  Gamma/(sigma J) >= min{c_X/sqrt(Lambda), 1/((K+1/nu) sigma), G1^2/(2 e tau s_hi sigma)}  (L^2 = Var X_z of the state)  min_ratio=28.81
+PASS  localised weight (pendulum; psi is only C^1, so the quadrature of the identity is less accurate): core identity, (E1), the other side, and the main term with c_X = 0.1720  identity_defect=8.689e-07  E1=0.3561  other_side_min_ratio=5.644  main_min_ratio=1437
+PASS  n = 4 (flat-top pendulum): Hoelder (E1) S_psi <= C2 (2 N0)^(1/2) B^(1/2) + G1^2 A, (E3), and the main term with c_4 = 0.0568  E1=0.4845  E3=0.552  main_min_ratio=134.6
+PASS  combs (16 windows, sigma down to 1e-8): main term, outside  sigma J g >= omega_o Gamma,  Theorem U-R,  (E3)  main_min_ratio=87.79  outside_min_ratio=1.177  UR_max_ratio=0.0004822  E3_max_ratio=0.4715
+PASS  classical Lemma S:  E|st|^3 = E[|st| tr Ht] + E[st^T Ht st/|st|]  and  E|st|^3 <= (D + 1) sqrt(J), D = 2  (|st| has a cone at st = 0: the smoothed identity is the accurate test)  identity_defect=0.0005122  smoothed_identity_defect=7.7e-09  max_ratio_to_3_sqrtJ=0.8384
+PASS  exchange identity  E[st_a W_bb] = E[st_b Ht_ab]  (a = p, b = z; one integration by parts) and  E[Ht_ab^2] <= 3  identity_defect_over_sqrtJ=5.651e-17  max_E_Hab2_over_3=0.08261
+ALL U3 CHECKS PASS

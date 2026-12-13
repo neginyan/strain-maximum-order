@@ -1,0 +1,92 @@
+{
+ "Glaeser  V'''^2 <= 2 M4 phi (pointwise, 6 potentials);  wrong version V'''^2 <= M4 phi fails": {
+  "ok": true,
+  "max_ratio": 1.0000000003701104,
+  "wrong_version_max_ratio": 2.0000000007402208
+ },
+ "terrain: C2 = sup V'^2/phi equals 2/c4 for the family (attained at the top)": {
+  "ok": true,
+  "max_C2_c4_over_2": 0.9999999994448346,
+  "min_C2_c4_over_2": 0.9999999272116741
+ },
+ "localised weight of the pendulum (r = 1): psi^2 <= 2 phi, 1 - psi' <= c1 phi (c1 = 13.09), |psi| <= 0.2863": {
+  "ok": true,
+  "max_psi2_over_phi": 1.9999999922688108,
+  "max_1_minus_dpsi_over_phi": 11.999999991263532,
+  "max_abs_psi": 0.28621670100885965
+ },
+ "flat-top pendulum: V'^2 <= C2 phi^(1/2) with C2 = (1000/243) sqrt(3/8)": {
+  "ok": true,
+  "max_ratio": 2.520051175702024,
+  "C2": 2.5200511757028576,
+  "G1": 1.3722219796173216
+ },
+ "core identity  sigma E[psi' st_p^2] = 2 sqrt2 E[psi D_p st_w]  (psi = -V'; 174 states x potentials); wrong constant 2 instead of 2 sqrt2": {
+  "ok": true,
+  "max_rel_defect": 2.5846787002511916e-10,
+  "wrong_constant_defect": 0.2928932189962169
+ },
+ "core inequality on the lines  E[psi^2 D_p^2] <= S/(1-tau) ln(m/(tau S));  wrong version without the logarithm fails on a comb along p": {
+  "ok": true,
+  "max_ratio": 0.5501676877595596,
+  "ratio_on_the_p_comb": 0.5501676877595596,
+  "without_the_logarithm_on_mixtures": 0.9449052491866684,
+  "without_the_logarithm_on_the_p_comb": 2.6518778490828616
+ },
+ "bookkeeping (E1) S_psi <= 2 C2 N0 + G1^2 A,  (E2) A S* <= P2 Gamma^2,  (E3) E[phi st_p^2] <= e3 Gamma,  Gamma >= nu A + N0,  (E4) E[st_p^2] >= (sqrtB - sqrtA)^2/2": {
+  "ok": true,
+  "E1": 0.5923199967930749,
+  "E2": 0.9812077948818615,
+  "E3": 0.8306126958553699,
+  "Gamma_lower": 0.9985821313147019,
+  "E4_min_ratio": 1.1298840354591375
+ },
+ "wrong version of (E3) with e3/2 fails (thin line along z at the well)": {
+  "ok": true,
+  "max_ratio": 1.6612253917107398
+ },
+ "Theorem U-R  |remainder| <= sigma sqrt(e3 M4 Gamma) + (sqrt15/6) M4 sigma^2 sqrt(Jp)": {
+  "ok": true,
+  "max_ratio": 0.044974639643651455
+ },
+ "Lemma 10 of paper L (W_zz) and the bound on E2 used inside:  |E2| <= (sigma/2)(2 sqrt(M4 N0) + G3 sqrtA) Xi": {
+  "ok": true,
+  "W_max_ratio": 0.5441513636039094,
+  "E2_max_ratio": 0.20986125554148596
+ },
+ "main term  Gamma/(sigma J) >= min{c_X/sqrt(Lambda), 1/((K+1/nu) sigma), G1^2/(2 e tau s_hi sigma)}  (L^2 = Var X_z of the state)": {
+  "ok": true,
+  "min_ratio": 28.808683938135424
+ },
+ "localised weight (pendulum; psi is only C^1, so the quadrature of the identity is less accurate): core identity, (E1), the other side, and the main term with c_X = 0.1720": {
+  "ok": true,
+  "identity_defect": 8.689161241448414e-07,
+  "E1": 0.30976281310603343,
+  "other_side_min_ratio": 5.6438401434266465,
+  "main_min_ratio": 1436.913933782161
+ },
+ "n = 4 (flat-top pendulum): Hoelder (E1) S_psi <= C2 (2 N0)^(1/2) B^(1/2) + G1^2 A, (E3), and the main term with c_4 = 0.0568": {
+  "ok": true,
+  "E1": 0.4892335569350702,
+  "E3": 0.5520274649442802,
+  "main_min_ratio": 134.639265450269
+ },
+ "combs (72 windows, sigma down to 1e-8): main term, outside  sigma J g >= omega_o Gamma,  Theorem U-R,  (E3)": {
+  "ok": true,
+  "main_min_ratio": 66.84675551626668,
+  "outside_min_ratio": 1.1770279515560442,
+  "UR_max_ratio": 0.0017151901545272151,
+  "E3_max_ratio": 0.496900076136102
+ },
+ "classical Lemma S:  E|st|^3 = E[|st| tr Ht] + E[st^T Ht st/|st|]  and  E|st|^3 <= (D + 1) sqrt(J), D = 2  (|st| has a cone at st = 0: the smoothed identity is the accurate test)": {
+  "ok": true,
+  "identity_defect": 0.0005122444623308247,
+  "smoothed_identity_defect": 8.680170943338494e-07,
+  "max_ratio_to_3_sqrtJ": 0.7734727608362673
+ },
+ "exchange identity  E[st_a W_bb] = E[st_b Ht_ab]  (a = p, b = z; one integration by parts) and  E[Ht_ab^2] <= 3": {
+  "ok": true,
+  "identity_defect_over_sqrtJ": 2.1576532305175013e-14,
+  "max_E_Hab2_over_3": 0.08261467941822521
+ }
+}

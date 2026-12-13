@@ -1,0 +1,10 @@
+T  rem     pendulum  sigma=4.1e-05    25 evals     2 s | lemma4 4.81e-06  CS 0.51  L10 0.01  R' 0.10  |E2+R'|/Gamma 1.25e-10  J/J0 722  outside  g/bound 2.09e+06  sJg/((1-d)Gamma) 1.33333
+D  gap     pendulum  sigma=4.1e-05    25 evals    56 s | lemma4 0.00175  CS 0.01  L10 0.12  R' 0.12  |E2+R'|/Gamma 1.42e-05  J/J0 651  outside  g/bound 35.77  sJg/((1-d)Gamma) 1.33331
+power check (pendulum, sigma=4.1e-05): one-Gaussian search from g = 2417.2244 down to 0.99996925; closed-form Gaussian floor (Lemma G of U2) 0.99996925, rel. 8.3e-13
+T  rem     pendulum  sigma=1.0e-02    25 evals     2 s | lemma4 0.00117  CS 0.51  L10 0.01  R' 0.10  |E2+R'|/Gamma 7.43e-06  J/J0 722  outside  g/bound 6458  sJg/((1-d)Gamma) 1.33334
+T  nolog   pendulum  sigma=1.0e-02    25 evals     2 s | lemma4 0.00105  CS 0.48  L10 0.02  R' 0.10  |E2+R'|/Gamma 6.45e-06  J/J0 757  outside  g/bound 6343  sJg/((1-d)Gamma) 1.33334
+T  rem     flat      sigma=7.9e-10    25 evals     2 s | lemma4 1.16e-17  CS 0.00  L10 0.01  R' 0.00  |E2+R'|/Gamma 1.31e-26  J/J0 7.94e+03  outside  g/bound 7.374e+14  sJg/((1-d)Gamma) 1.33333
+P  rem     flat      sigma=1.0e-02    25 evals     2 s | lemma4 2.03e-11  CS 0.00  L10 0.54  R' 0.00  |E2+R'|/Gamma 7.26e-13  J/J0 2.74e+04  outside  g/bound 6.952e+04  sJg/((1-d)Gamma) 1.33333
+   (G: best of the random pre-screen 0.008344)
+G  lemma4  pendulum  sigma=1.0e-02    25 evals     0 s | lemma4 0.00975  CS 0.11  L10 0.19  R' 0.05  |E2+R'|/Gamma 0.000124  J/J0 5.64e+03  outside  g/bound 4466  sJg/((1-d)Gamma) 1.33350
+U6 BREAK DONE (67 s)

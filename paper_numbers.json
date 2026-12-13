@@ -1,0 +1,1678 @@
+{
+ "note": "Every number printed in the paper that comes from a computation. Rules: down = a lower-bound constant may not exceed the certified value; up = an upper-bound constant (or C') may not be below the computed value; range = a printed range may not exceed the largest admissible value; approx = absolute agreement within tol (half a unit in the last printed digit); sum_up = the printed value may not be below the sum of the listed terms.",
+ "numbers": [
+  {
+   "where": "Thm n=2 / abstract: pendulum c",
+   "printed": 0.0685,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "pendulum, c_X of U3 Theorem 3",
+    "interval",
+    "c"
+   ],
+   "rule": "down"
+  },
+  {
+   "where": "Thm n=2 / abstract: pendulum C'",
+   "printed": 2.643,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "pendulum, c_X of U3 Theorem 3",
+    "interval",
+    "C_prime"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Thm n=2 / abstract: pendulum sigma_0",
+   "printed": 4.1e-05,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "pendulum, c_X of U3 Theorem 3",
+    "derived",
+    "sigma0_max"
+   ],
+   "rule": "range"
+  },
+  {
+   "where": "Thm n=2 / intro: factor 3.2 over c = 0.02106",
+   "printed": 0.067392,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "pendulum, c_X of U3 Theorem 3",
+    "interval",
+    "c"
+   ],
+   "rule": "down"
+  },
+  {
+   "where": "Cor 9(b): lower constant",
+   "printed": 0.025,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "flat-top pendulum, psi = -V'",
+    "interval",
+    "c"
+   ],
+   "rule": "down"
+  },
+  {
+   "where": "Cor 9(b): C'",
+   "printed": 2.643,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "flat-top pendulum, psi = -V'",
+    "interval",
+    "C_prime"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Cor 9(b): sigma_0",
+   "printed": 7.9e-10,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "flat-top pendulum, psi = -V'",
+    "derived",
+    "sigma0_max"
+   ],
+   "rule": "range"
+  },
+  {
+   "where": "After Cor 9: Gaussian constant C_4",
+   "printed": 1.1906,
+   "file": "src/order_n/out/u5_constants.json",
+   "path": [
+    "flat-top pendulum (n=4), psi = -V'",
+    "upper_const"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "After Cor 9: sigma_1 (outside part)",
+   "printed": 0.0099,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "flat-top pendulum, psi = -V'",
+    "derived",
+    "sigma1_max"
+   ],
+   "rule": "range"
+  },
+  {
+   "where": "After Cor 9: omega_o",
+   "printed": 0.7908,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "flat-top pendulum, psi = -V'",
+    "interval",
+    "omega_o"
+   ],
+   "rule": "down"
+  },
+  {
+   "where": "After Cor 9: main-term constant c_4",
+   "printed": 0.05677,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "flat-top pendulum, psi = -V'",
+    "interval",
+    "c_n"
+   ],
+   "rule": "down"
+  },
+  {
+   "where": "Cor 9(c): lower constant",
+   "printed": 0.0091,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "order-6 pendulum, psi = -V'",
+    "interval",
+    "c"
+   ],
+   "rule": "down"
+  },
+  {
+   "where": "Cor 9(c): sigma_0",
+   "printed": 1.3e-15,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "order-6 pendulum, psi = -V'",
+    "derived",
+    "sigma0_max"
+   ],
+   "rule": "range"
+  },
+  {
+   "where": "After Cor 9: Gaussian constant C_6",
+   "printed": 1.3732,
+   "file": "src/order_n/out/u5_constants.json",
+   "path": [
+    "order-6 pendulum (n=6), psi = -V'",
+    "upper_const"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Table 1 pendulum: main-term constant",
+   "printed": 0.13629,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "pendulum, c_X of U3 Theorem 3",
+    "interval",
+    "c_n"
+   ],
+   "rule": "down"
+  },
+  {
+   "where": "Table 1 pendulum: J_0",
+   "printed": 0.00011,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "pendulum, c_X of U3 Theorem 3",
+    "derived",
+    "J0_max"
+   ],
+   "rule": "range"
+  },
+  {
+   "where": "Table 1 pendulum: sigma_0",
+   "printed": 4.1e-05,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "pendulum, c_X of U3 Theorem 3",
+    "derived",
+    "sigma0_max"
+   ],
+   "rule": "range"
+  },
+  {
+   "where": "Table 1 pendulum: c",
+   "printed": 0.06857,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "pendulum, c_X of U3 Theorem 3",
+    "interval",
+    "c"
+   ],
+   "rule": "down"
+  },
+  {
+   "where": "Table 1 pendulum: asymptotic constant",
+   "printed": 0.125,
+   "file": "src/order_n/out/u5_constants.json",
+   "path": [
+    "pendulum (n=2), main term of Theorem 3 of U3 (c_X)",
+    "asymptotic_lower"
+   ],
+   "rule": "down"
+  },
+  {
+   "where": "Table 1 pendulum: Gaussian constant",
+   "printed": 1.0,
+   "file": "src/order_n/out/u5_constants.json",
+   "path": [
+    "pendulum (n=2), main term of Theorem 3 of U3 (c_X)",
+    "upper_const"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Table 1 pendulum: C' = 2.643",
+   "printed": 2.643,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "pendulum, c_X of U3 Theorem 3",
+    "interval",
+    "C_prime"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Table 1 flat top (-V'): main-term constant",
+   "printed": 0.05677,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "flat-top pendulum, psi = -V'",
+    "interval",
+    "c_n"
+   ],
+   "rule": "down"
+  },
+  {
+   "where": "Table 1 flat top (-V'): J_0",
+   "printed": 1.01e-05,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "flat-top pendulum, psi = -V'",
+    "derived",
+    "J0_max"
+   ],
+   "rule": "range"
+  },
+  {
+   "where": "Table 1 flat top (-V'): sigma_0",
+   "printed": 7.9e-10,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "flat-top pendulum, psi = -V'",
+    "derived",
+    "sigma0_max"
+   ],
+   "rule": "range"
+  },
+  {
+   "where": "Table 1 flat top (-V'): c",
+   "printed": 0.025,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "flat-top pendulum, psi = -V'",
+    "interval",
+    "c"
+   ],
+   "rule": "down"
+  },
+  {
+   "where": "Table 1 flat top (-V'): asymptotic constant",
+   "printed": 0.03937,
+   "file": "src/order_n/out/u5_constants.json",
+   "path": [
+    "flat-top pendulum (n=4), psi = -V'",
+    "asymptotic_lower"
+   ],
+   "rule": "down"
+  },
+  {
+   "where": "Table 1 flat top (-V'): Gaussian constant",
+   "printed": 1.1906,
+   "file": "src/order_n/out/u5_constants.json",
+   "path": [
+    "flat-top pendulum (n=4), psi = -V'",
+    "upper_const"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Table 1 flat top (-V'): C' = 2.643",
+   "printed": 2.643,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "flat-top pendulum, psi = -V'",
+    "interval",
+    "C_prime"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Table 1 flat top (chi_4): main-term constant",
+   "printed": 0.06023,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "flat-top pendulum, localised chi_4 (r = 1)",
+    "interval",
+    "c_n"
+   ],
+   "rule": "down"
+  },
+  {
+   "where": "Table 1 flat top (chi_4): J_0",
+   "printed": 1.01e-05,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "flat-top pendulum, localised chi_4 (r = 1)",
+    "derived",
+    "J0_max"
+   ],
+   "rule": "range"
+  },
+  {
+   "where": "Table 1 flat top (chi_4): sigma_0",
+   "printed": 8.7e-10,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "flat-top pendulum, localised chi_4 (r = 1)",
+    "derived",
+    "sigma0_max"
+   ],
+   "rule": "range"
+  },
+  {
+   "where": "Table 1 flat top (chi_4): c",
+   "printed": 0.02653,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "flat-top pendulum, localised chi_4 (r = 1)",
+    "interval",
+    "c"
+   ],
+   "rule": "down"
+  },
+  {
+   "where": "Table 1 flat top (chi_4): asymptotic constant",
+   "printed": 0.03937,
+   "file": "src/order_n/out/u5_constants.json",
+   "path": [
+    "flat-top pendulum (n=4), localised weight chi_4 (r=1)",
+    "asymptotic_lower"
+   ],
+   "rule": "down"
+  },
+  {
+   "where": "Table 1 flat top (chi_4): Gaussian constant",
+   "printed": 1.1906,
+   "file": "src/order_n/out/u5_constants.json",
+   "path": [
+    "flat-top pendulum (n=4), localised weight chi_4 (r=1)",
+    "upper_const"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Table 1 flat top (chi_4): C' = 2.643",
+   "printed": 2.643,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "flat-top pendulum, localised chi_4 (r = 1)",
+    "interval",
+    "C_prime"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Table 1 order 6: main-term constant",
+   "printed": 0.02214,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "order-6 pendulum, psi = -V'",
+    "interval",
+    "c_n"
+   ],
+   "rule": "down"
+  },
+  {
+   "where": "Table 1 order 6: J_0",
+   "printed": 1.32e-06,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "order-6 pendulum, psi = -V'",
+    "derived",
+    "J0_max"
+   ],
+   "rule": "range"
+  },
+  {
+   "where": "Table 1 order 6: sigma_0",
+   "printed": 1.3e-15,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "order-6 pendulum, psi = -V'",
+    "derived",
+    "sigma0_max"
+   ],
+   "rule": "range"
+  },
+  {
+   "where": "Table 1 order 6: c",
+   "printed": 0.00912,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "order-6 pendulum, psi = -V'",
+    "interval",
+    "c"
+   ],
+   "rule": "down"
+  },
+  {
+   "where": "Table 1 order 6: asymptotic constant",
+   "printed": 0.01551,
+   "file": "src/order_n/out/u5_constants.json",
+   "path": [
+    "order-6 pendulum (n=6), psi = -V'",
+    "asymptotic_lower"
+   ],
+   "rule": "down"
+  },
+  {
+   "where": "Table 1 order 6: Gaussian constant",
+   "printed": 1.3732,
+   "file": "src/order_n/out/u5_constants.json",
+   "path": [
+    "order-6 pendulum (n=6), psi = -V'",
+    "upper_const"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Table 1 order 6: C' = 2.643",
+   "printed": 2.643,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "order-6 pendulum, psi = -V'",
+    "interval",
+    "C_prime"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Table 1 chi_4: sigma_1",
+   "printed": 0.0028,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "flat-top pendulum, localised chi_4 (r = 1)",
+    "derived",
+    "sigma1_max"
+   ],
+   "rule": "range"
+  },
+  {
+   "where": "Table 1 flat top: C_2 (enclosure used)",
+   "printed": 2.5216,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "terrain",
+    "flat",
+    "C2"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Table 1 flat top: G_1",
+   "printed": 1.3732,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "terrain",
+    "flat",
+    "G1"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Table 1 chi_4: C_2",
+   "printed": 2.4506,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "terrain",
+    "loc",
+    "C2"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Table 1 chi_4: G_1",
+   "printed": 0.4562,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "terrain",
+    "loc",
+    "G1"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Table 1 chi_4: c_1",
+   "printed": 71.14,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "terrain",
+    "loc",
+    "c1"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Table 1 order 6: C_2",
+   "printed": 2.9811,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "terrain",
+    "order6",
+    "C2"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Table 1 order 6: G_1",
+   "printed": 1.5873,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "terrain",
+    "order6",
+    "G1"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Sec 8: c_X closed form (pendulum)",
+   "printed": 0.136294,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "pendulum, c_X of U3 Theorem 3",
+    "interval",
+    "c_n"
+   ],
+   "rule": "down"
+  },
+  {
+   "where": "Sec 8: lambda_400",
+   "printed": 0.44625,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "pendulum, c_X of U3 Theorem 3",
+    "derived",
+    "lambda_K"
+   ],
+   "rule": "approx",
+   "tol": 5e-06
+  },
+  {
+   "where": "Sec 8: bracket at J_0 (pendulum)",
+   "printed": 0.24942,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "pendulum, c_X of U3 Theorem 3",
+    "interval",
+    "bracket"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Sec 8: largest admissible sigma_0 (pendulum)",
+   "printed": 4.19e-05,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "pendulum, c_X of U3 Theorem 3",
+    "derived",
+    "sigma0_max"
+   ],
+   "rule": "approx",
+   "tol": 5e-08
+  },
+  {
+   "where": "Sec 8: largest admissible sigma_0 (flat top)",
+   "printed": 7.94e-10,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "flat-top pendulum, psi = -V'",
+    "derived",
+    "sigma0_max"
+   ],
+   "rule": "approx",
+   "tol": 5e-13
+  },
+  {
+   "where": "Sec 8: largest admissible sigma_0 (order 6)",
+   "printed": 1.37e-15,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "order-6 pendulum, psi = -V'",
+    "derived",
+    "sigma0_max"
+   ],
+   "rule": "approx",
+   "tol": 5e-18
+  },
+  {
+   "where": "Sec 8: left side of (s0) at 4.1e-5 (pendulum)",
+   "printed": 0.2464,
+   "file": "src/order_n/out/u5_constants.json",
+   "path": [
+    "pendulum (n=2), main term of Theorem 3 of U3 (c_X)",
+    "routeB_terms"
+   ],
+   "rule": "sum_up"
+  },
+  {
+   "where": "Proof: omega_o (pendulum)",
+   "printed": 0.849,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "pendulum, c_X of U3 Theorem 3",
+    "interval",
+    "omega_o"
+   ],
+   "rule": "down"
+  },
+  {
+   "where": "Proof: c (pendulum)",
+   "printed": 0.068572,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "pendulum, c_X of U3 Theorem 3",
+    "interval",
+    "c"
+   ],
+   "rule": "down"
+  },
+  {
+   "where": "Proof: C' (pendulum)",
+   "printed": 2.6426,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "pendulum, c_X of U3 Theorem 3",
+    "interval",
+    "C_prime"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Proof: c_4 main term (flat top)",
+   "printed": 0.056778,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "flat-top pendulum, psi = -V'",
+    "interval",
+    "c_n"
+   ],
+   "rule": "down"
+  },
+  {
+   "where": "Proof: c (flat top)",
+   "printed": 0.025006,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "flat-top pendulum, psi = -V'",
+    "interval",
+    "c"
+   ],
+   "rule": "down"
+  },
+  {
+   "where": "Proof: omega_o (flat top)",
+   "printed": 0.79087,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "flat-top pendulum, psi = -V'",
+    "interval",
+    "omega_o"
+   ],
+   "rule": "down"
+  },
+  {
+   "where": "Proof: c (order 6)",
+   "printed": 0.0091258,
+   "file": "src/independent_check/out/u6_constants.json",
+   "path": [
+    "order-6 pendulum, psi = -V'",
+    "interval",
+    "c"
+   ],
+   "rule": "down"
+  },
+  {
+   "where": "Table 2: largest ratio, CS",
+   "printed": 0.71,
+   "file": "checks_summary.json",
+   "path": [
+    "lines_random_states",
+    "max_ratio",
+    "CS"
+   ],
+   "rule": "approx",
+   "tol": 0.005
+  },
+  {
+   "where": "Table 2: largest ratio, glaeser_E3",
+   "printed": 0.19,
+   "file": "checks_summary.json",
+   "path": [
+    "lines_random_states",
+    "max_ratio",
+    "glaeser_E3"
+   ],
+   "rule": "approx",
+   "tol": 0.005
+  },
+  {
+   "where": "Table 2: largest ratio, L10",
+   "printed": 0.46,
+   "file": "checks_summary.json",
+   "path": [
+    "lines_random_states",
+    "max_ratio",
+    "L10"
+   ],
+   "rule": "approx",
+   "tol": 0.005
+  },
+  {
+   "where": "Table 2: largest ratio, Iz_le_J",
+   "printed": 0.98,
+   "file": "checks_summary.json",
+   "path": [
+    "lines_random_states",
+    "max_ratio",
+    "Iz_le_J"
+   ],
+   "rule": "approx",
+   "tol": 0.005
+  },
+  {
+   "where": "Table 2: largest ratio, Jp_le_J",
+   "printed": 0.97,
+   "file": "checks_summary.json",
+   "path": [
+    "lines_random_states",
+    "max_ratio",
+    "Jp_le_J"
+   ],
+   "rule": "approx",
+   "tol": 0.005
+  },
+  {
+   "where": "Table 2: largest ratio, E3",
+   "printed": 0.94,
+   "file": "checks_summary.json",
+   "path": [
+    "lines_random_states",
+    "max_ratio",
+    "E3"
+   ],
+   "rule": "approx",
+   "tol": 0.005
+  },
+  {
+   "where": "Table 2: largest ratio, Rprime",
+   "printed": 0.61,
+   "file": "checks_summary.json",
+   "path": [
+    "lines_random_states",
+    "max_ratio",
+    "Rprime"
+   ],
+   "rule": "approx",
+   "tol": 0.005
+  },
+  {
+   "where": "Table 2: largest ratio, lemma4_first",
+   "printed": 0.019,
+   "file": "checks_summary.json",
+   "path": [
+    "lines_random_states",
+    "max_ratio",
+    "lemma4_first"
+   ],
+   "rule": "approx",
+   "tol": 0.0005
+  },
+  {
+   "where": "Table 2: number of random states",
+   "printed": 840,
+   "file": "checks_summary.json",
+   "path": [
+    "lines_random_states",
+    "states"
+   ],
+   "rule": "approx",
+   "tol": 0.5
+  },
+  {
+   "where": "Table 2: power check, Lemma W without the logarithm",
+   "printed": 1.8,
+   "file": "checks_summary.json",
+   "path": [
+    "lines_random_states",
+    "wrong_version_without_log_max_ratio"
+   ],
+   "rule": "approx",
+   "tol": 0.005
+  },
+  {
+   "where": "Table 2: pendulum, largest remainder/Gamma at sigma_0",
+   "printed": 1.7e-05,
+   "file": "checks_summary.json",
+   "path": [
+    "adversarial_at_sigma0",
+    "pendulum",
+    "max_remainder_over_Gamma"
+   ],
+   "rule": "approx",
+   "tol": 5e-07
+  },
+  {
+   "where": "Table 2: pendulum, smallest g over the bound at sigma_0",
+   "printed": 33,
+   "file": "checks_summary.json",
+   "path": [
+    "adversarial_at_sigma0",
+    "pendulum",
+    "min_g_over_proved_bound"
+   ],
+   "rule": "down"
+  },
+  {
+   "where": "Table 2: flat top, largest remainder/Gamma at sigma_0",
+   "printed": 5.2e-11,
+   "file": "checks_summary.json",
+   "path": [
+    "adversarial_at_sigma0",
+    "flat",
+    "max_remainder_over_Gamma"
+   ],
+   "rule": "approx",
+   "tol": 5e-13
+  },
+  {
+   "where": "Table 2: comb minima over the lower bound (smallest)",
+   "printed": 99,
+   "file": "checks_summary.json",
+   "path": [
+    "flat_top_comb_search",
+    "min_over_lower"
+   ],
+   "rule": "down"
+  },
+  {
+   "where": "Table 2: comb minima over the lower bound (largest)",
+   "printed": 162,
+   "file": "checks_summary.json",
+   "path": [
+    "flat_top_comb_search",
+    "rows",
+    0,
+    "over_lower"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Table 2: comb minima below the Gaussian bound (largest ratio)",
+   "printed": 1.0,
+   "file": "checks_summary.json",
+   "path": [
+    "flat_top_comb_search",
+    "max_over_upper"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Table 2: apparent power at the coarse end",
+   "printed": 0.42,
+   "file": "checks_summary.json",
+   "path": [
+    "flat_top_comb_search",
+    "rows",
+    1,
+    "apparent_power"
+   ],
+   "rule": "approx",
+   "tol": 0.005
+  },
+  {
+   "where": "Table 2: apparent power at the fine end",
+   "printed": 0.39,
+   "file": "checks_summary.json",
+   "path": [
+    "flat_top_comb_search",
+    "rows",
+    6,
+    "apparent_power"
+   ],
+   "rule": "approx",
+   "tol": 0.005
+  },
+  {
+   "where": "Table 2: search reaches the Gaussian optimum to",
+   "printed": 4e-05,
+   "file": "checks_summary.json",
+   "path": [
+    "search_reaches_gaussian_floor_max_rel"
+   ],
+   "rule": "approx",
+   "tol": 5e-06
+  },
+  {
+   "where": "Table 2: V_b, smallest ratio",
+   "printed": 0.94,
+   "file": "checks_summary.json",
+   "path": [
+    "family_Vb",
+    "ratio_to_sqrtc4_pendulum_min"
+   ],
+   "rule": "approx",
+   "tol": 0.005
+  },
+  {
+   "where": "Table 2: V_b, largest ratio",
+   "printed": 1.07,
+   "file": "checks_summary.json",
+   "path": [
+    "family_Vb",
+    "ratio_to_sqrtc4_pendulum_max"
+   ],
+   "rule": "approx",
+   "tol": 0.005
+  },
+  {
+   "where": "Table 2: V_b, comb over proved bound (smallest)",
+   "printed": 20,
+   "file": "checks_summary.json",
+   "path": [
+    "family_Vb",
+    "comb_over_proved_min"
+   ],
+   "rule": "down"
+  },
+  {
+   "where": "Sec 8 / Sec 9: remainder at most 0.26 % at sigma = 1e-2",
+   "printed": 0.0026,
+   "file": "checks_summary.json",
+   "path": [
+    "remainder_over_Gamma_at_1e-2_max"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Cor 9(a): range of the upper bound",
+   "printed": 4.1e-05,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "pendulum",
+    "decimal",
+    "sigma_at_rho1"
+   ],
+   "rule": "range"
+  },
+  {
+   "where": "Cor 9(a) / Table 1: C_up",
+   "printed": 0.9521,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "pendulum",
+    "decimal",
+    "C_up"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Cor 9(a) / Table 1: C''",
+   "printed": 4.336,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "pendulum",
+    "decimal",
+    "C3"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Cor 9(a) / Table 1: same form (+2.643)",
+   "printed": 1.4155,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "pendulum",
+    "decimal",
+    "C_same"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Table 1 pendulum: eta_*",
+   "printed": 0.0294,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "pendulum",
+    "decimal",
+    "eta"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Table 1 pendulum: delta_u",
+   "printed": 0.068,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "pendulum",
+    "decimal",
+    "delta_u"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Thm 11 / Table 1 pendulum: K_up",
+   "printed": 0.7072,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "pendulum",
+    "decimal",
+    "asym_upper"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Thm 11 / Table 1 pendulum: K_up/K_low",
+   "printed": 5.66,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "pendulum",
+    "decimal",
+    "asym_ratio"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Sec 8 pendulum: delta from Theorem 22",
+   "printed": 0.2831,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "pendulum",
+    "decimal",
+    "delta_T20"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Cor 9(a) wide: range",
+   "printed": 0.00045,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "pendulum",
+    "wide_decimal",
+    "sigma_at_rho1"
+   ],
+   "rule": "range"
+  },
+  {
+   "where": "Cor 9(a) wide / Table 1: C_up",
+   "printed": 1.1613,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "pendulum",
+    "wide_decimal",
+    "C_up"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Cor 9(a) wide / Table 1: C''",
+   "printed": 4.655,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "pendulum",
+    "wide_decimal",
+    "C3"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Table 1 pendulum wide: eta_*",
+   "printed": 0.1339,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "pendulum",
+    "wide_decimal",
+    "eta"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Table 1 pendulum wide: delta_u",
+   "printed": 0.1826,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "pendulum",
+    "wide_decimal",
+    "delta_u"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Cor 9(b): range of the upper bound",
+   "printed": 7.9e-10,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "flat",
+    "decimal",
+    "sigma_at_rho1"
+   ],
+   "rule": "range"
+  },
+  {
+   "where": "Cor 9(b) / Table 1: C_up",
+   "printed": 1.2117,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "flat",
+    "decimal",
+    "C_up"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Cor 9(b) / Table 1: C''",
+   "printed": 7.563,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "flat",
+    "decimal",
+    "C3"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Cor 9(b) / Table 1: same form (+2.643)",
+   "printed": 1.7675,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "flat",
+    "decimal",
+    "C_same"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Table 1 flat: eta_*",
+   "printed": 0.0067,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "flat",
+    "decimal",
+    "eta"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Table 1 flat: delta_u",
+   "printed": 0.0282,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "flat",
+    "decimal",
+    "delta_u"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Thm 11 / Table 1 flat: K_up",
+   "printed": 0.9828,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "flat",
+    "decimal",
+    "asym_upper"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Thm 11 / Table 1 flat: K_up/K_low",
+   "printed": 24.97,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "flat",
+    "decimal",
+    "asym_ratio"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Sec 8 flat: delta from Theorem 22",
+   "printed": 0.186,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "flat",
+    "decimal",
+    "delta_T20"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Cor 9(b) wide: range",
+   "printed": 4.1e-06,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "flat",
+    "wide_decimal",
+    "sigma_at_rho1"
+   ],
+   "rule": "range"
+  },
+  {
+   "where": "Cor 9(b) wide / Table 1: C_up",
+   "printed": 1.7815,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "flat",
+    "wide_decimal",
+    "C_up"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Cor 9(b) wide / Table 1: C''",
+   "printed": 8.137,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "flat",
+    "wide_decimal",
+    "C3"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Table 1 flat wide: eta_*",
+   "printed": 0.1759,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "flat",
+    "wide_decimal",
+    "eta"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Table 1 flat wide: delta_u",
+   "printed": 0.2943,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "flat",
+    "wide_decimal",
+    "delta_u"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Cor 9(c): range of the upper bound",
+   "printed": 1.3e-15,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "order6",
+    "decimal",
+    "sigma_at_rho1"
+   ],
+   "rule": "range"
+  },
+  {
+   "where": "Cor 9(c) / Table 1: C_up",
+   "printed": 1.5976,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "order6",
+    "decimal",
+    "C_up"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Cor 9(c) / Table 1: C''",
+   "printed": 11.458,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "order6",
+    "decimal",
+    "C3"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Cor 9(c) / Table 1: same form (+2.643)",
+   "printed": 2.2919,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "order6",
+    "decimal",
+    "C_same"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Table 1 order6: eta_*",
+   "printed": 0.0021,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "order6",
+    "decimal",
+    "eta"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Table 1 order6: delta_u",
+   "printed": 0.0126,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "order6",
+    "decimal",
+    "delta_u"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Thm 11 / Table 1 order6: K_up",
+   "printed": 1.3732,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "order6",
+    "decimal",
+    "asym_upper"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Thm 11 / Table 1 order6: K_up/K_low",
+   "printed": 88.54,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "order6",
+    "decimal",
+    "asym_ratio"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Sec 8 order6: delta from Theorem 22",
+   "printed": 0.1383,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "order6",
+    "decimal",
+    "delta_T20"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Cor 9(c) wide: range",
+   "printed": 6.3e-09,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "order6",
+    "wide_decimal",
+    "sigma_at_rho1"
+   ],
+   "rule": "range"
+  },
+  {
+   "where": "Cor 9(c) wide / Table 1: C_up",
+   "printed": 2.3462,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "order6",
+    "wide_decimal",
+    "C_up"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Cor 9(c) wide / Table 1: C''",
+   "printed": 12.062,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "order6",
+    "wide_decimal",
+    "C3"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Table 1 order6 wide: eta_*",
+   "printed": 0.1342,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "order6",
+    "wide_decimal",
+    "eta"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Table 1 order6 wide: delta_u",
+   "printed": 0.3139,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "order6",
+    "wide_decimal",
+    "delta_u"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Abstract: pendulum upper constant 1.4155",
+   "printed": 1.4155,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "pendulum",
+    "decimal",
+    "C_same"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Thm 11: K_low (flat top)",
+   "printed": 0.03937,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "flat",
+    "decimal",
+    "asym_lower"
+   ],
+   "rule": "down"
+  },
+  {
+   "where": "Thm 11: K_low (order 6)",
+   "printed": 0.01551,
+   "file": "src/log_upper/out/u9_certificate.json",
+   "path": [
+    "order6",
+    "decimal",
+    "asym_lower"
+   ],
+   "rule": "down"
+  },
+  {
+   "where": "Table 2: closed forms against the definition (largest relative difference)",
+   "printed": 3e-08,
+   "file": "src/log_upper/out/u9_bruteforce.json",
+   "path": [
+    "worst_rel_diff"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Table 2: bound on Gamma/(sigma J), largest ratio",
+   "printed": 0.99998,
+   "file": "src/log_upper/out/u9_bound_check.json",
+   "path": [
+    "worst",
+    "main"
+   ],
+   "rule": "approx",
+   "tol": 5e-06
+  },
+  {
+   "where": "Table 2: wrong version without the background term",
+   "printed": 1.33,
+   "file": "src/log_upper/out/u9_bound_check.json",
+   "path": [
+    "wrong",
+    "no_background"
+   ],
+   "rule": "approx",
+   "tol": 0.005
+  },
+  {
+   "where": "Table 2: wrong version without the edge term",
+   "printed": 1.33,
+   "file": "src/log_upper/out/u9_bound_check.json",
+   "path": [
+    "wrong",
+    "no_edge"
+   ],
+   "rule": "approx",
+   "tol": 0.005
+  },
+  {
+   "where": "Table 2: wrong version without the strain-deficit term",
+   "printed": 2.0,
+   "file": "src/log_upper/out/u9_bound_check.json",
+   "path": [
+    "wrong",
+    "no_strain"
+   ],
+   "rule": "approx",
+   "tol": 0.005
+  },
+  {
+   "where": "Table 2: ripple state at sigma_0, g",
+   "printed": 0.3597,
+   "file": "src/log_upper/out/u9_table.json",
+   "path": [
+    "cited",
+    "pendulum_sigma0",
+    "g"
+   ],
+   "rule": "approx",
+   "tol": 5e-05
+  },
+  {
+   "where": "Table 2: ripple state at sigma_0, g over the lower bound",
+   "printed": 18.7,
+   "file": "src/log_upper/out/u9_table.json",
+   "path": [
+    "cited",
+    "pendulum_sigma0",
+    "g_over_lower"
+   ],
+   "rule": "approx",
+   "tol": 0.05
+  },
+  {
+   "where": "Table 2: ripple state at sigma_0, |sigma J g - Gamma|/Gamma",
+   "printed": 1.4e-05,
+   "file": "src/log_upper/out/u9_table.json",
+   "path": [
+    "cited",
+    "pendulum_sigma0",
+    "abs_rem"
+   ],
+   "rule": "approx",
+   "tol": 5e-07
+  },
+  {
+   "where": "Table 2: power check, smallest growth factor",
+   "printed": 600.0,
+   "file": "src/log_upper/out/u9_power.json",
+   "path": [
+    "cited",
+    "growth_min"
+   ],
+   "rule": "down"
+  },
+  {
+   "where": "Table 2: power check, largest growth factor",
+   "printed": 200000000.0,
+   "file": "src/log_upper/out/u9_power.json",
+   "path": [
+    "cited",
+    "growth_max"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "Table 2: construction at sigma = 1e-4",
+   "printed": 1.3,
+   "file": "src/log_upper/out/u9_power.json",
+   "path": [
+    "cited",
+    "right_first"
+   ],
+   "rule": "approx",
+   "tol": 0.005
+  },
+  {
+   "where": "Table 2: construction at sigma = 1e-12",
+   "printed": 1.06,
+   "file": "src/log_upper/out/u9_power.json",
+   "path": [
+    "cited",
+    "right_last"
+   ],
+   "rule": "approx",
+   "tol": 0.005
+  },
+  {
+   "where": "Sec 8: ripple state on the flat top at 1e-10",
+   "printed": 8.7e-05,
+   "file": "src/log_upper/out/u9_table.json",
+   "path": [
+    "cited",
+    "flat_1e-10_g"
+   ],
+   "rule": "approx",
+   "tol": 5e-07
+  },
+  {
+   "where": "Sec 8: comb minimum on the flat top at 1e-10",
+   "printed": 0.000133,
+   "file": "checks_summary.json",
+   "path": [
+    "flat_top_comb_search",
+    "rows",
+    6,
+    "g_found"
+   ],
+   "rule": "approx",
+   "tol": 5e-07
+  },
+  {
+   "where": "Sec 8: |sigma J g - Gamma|/Gamma along the ripple states",
+   "printed": 6e-05,
+   "file": "src/log_upper/out/u9_table.json",
+   "path": [
+    "cited",
+    "max_abs_rem_sigma_le_4.5e-4"
+   ],
+   "rule": "up"
+  },
+  {
+   "where": "App D Step 2: C_Gamma over the sum of the items (smallest)",
+   "printed": 2.1,
+   "file": "src/log_upper/out/phase_errors_check.json",
+   "path": [
+    "CGamma_over_items_min"
+   ],
+   "rule": "down"
+  },
+  {
+   "where": "App D Step 2: C_B over the sum of the items (smallest)",
+   "printed": 1.2,
+   "file": "src/log_upper/out/phase_errors_check.json",
+   "path": [
+    "CB_over_items_min"
+   ],
+   "rule": "down"
+  },
+  {
+   "where": "Sec 9: pendulum, state over E0(H)/sigma at 1e-40",
+   "printed": 1.0107,
+   "file": "src/log_upper/out/ground_state_check.json",
+   "path": [
+    "b",
+    3,
+    "ratio_state_over_E0"
+   ],
+   "rule": "approx",
+   "tol": 5e-05
+  },
+  {
+   "where": "Sec 9: n = 4, factor of the anharmonic ground state",
+   "printed": 0.98,
+   "file": "src/log_upper/out/ground_state_check.json",
+   "path": [
+    "d",
+    "4",
+    "factor"
+   ],
+   "rule": "approx",
+   "tol": 0.0005
+  },
+  {
+   "where": "Sec 9: n = 6, factor of the anharmonic ground state",
+   "printed": 0.938,
+   "file": "src/log_upper/out/ground_state_check.json",
+   "path": [
+    "d",
+    "6",
+    "factor"
+   ],
+   "rule": "approx",
+   "tol": 0.0005
+  }
+ ]
+}

@@ -1,0 +1,260 @@
+{
+ "specific": [
+  {
+   "pot": "pendulum",
+   "sigma": 0.0001,
+   "dq_tilted": -7.747e-62,
+   "dq_untilted": -4.113e-05,
+   "tilt_share_of_A": 0.0001598,
+   "Lam_sig2_over_rho2": 0.0001574,
+   "edge_over_pred": 1.01826,
+   "Gamma_bg": 0.2482,
+   "Gamma_edge": 0.2526,
+   "Gamma_ripple": 0.4992,
+   "outside_share": 0.0004371,
+   "g_untilted_over_g": 1.000028875
+  },
+  {
+   "pot": "pendulum",
+   "sigma": 1e-08,
+   "dq_tilted": 0.0,
+   "dq_untilted": -6.878e-09,
+   "tilt_share_of_A": 7.363e-08,
+   "Lam_sig2_over_rho2": 7.362e-08,
+   "edge_over_pred": 1.00014,
+   "Gamma_bg": 0.25,
+   "Gamma_edge": 0.25,
+   "Gamma_ripple": 0.5,
+   "outside_share": 0.0004398,
+   "g_untilted_over_g": 1.000000005
+  },
+  {
+   "pot": "pendulum",
+   "sigma": 1e-12,
+   "dq_tilted": 0.0,
+   "dq_untilted": -8.766e-13,
+   "tilt_share_of_A": 1.524e-11,
+   "Lam_sig2_over_rho2": 1.524e-11,
+   "edge_over_pred": 1.0,
+   "Gamma_bg": 0.25,
+   "Gamma_edge": 0.25,
+   "Gamma_ripple": 0.5,
+   "outside_share": 0.0004398,
+   "g_untilted_over_g": 1.0
+  },
+  {
+   "pot": "flat",
+   "sigma": 0.0001,
+   "dq_tilted": 6.039e-62,
+   "dq_untilted": -1.701e-06,
+   "tilt_share_of_A": 2.924e-06,
+   "Lam_sig2_over_rho2": 2.679e-06,
+   "edge_over_pred": 1.10316,
+   "Gamma_bg": 0.321,
+   "Gamma_edge": 0.3539,
+   "Gamma_ripple": 0.3251,
+   "outside_share": 0.002877,
+   "g_untilted_over_g": 1.000001604
+  },
+  {
+   "pot": "flat",
+   "sigma": 1e-08,
+   "dq_tilted": -9.94e-62,
+   "dq_untilted": -1.249e-11,
+   "tilt_share_of_A": 7.819e-11,
+   "Lam_sig2_over_rho2": 7.798e-11,
+   "edge_over_pred": 1.00323,
+   "Gamma_bg": 0.3329,
+   "Gamma_edge": 0.334,
+   "Gamma_ripple": 0.3331,
+   "outside_share": 0.002945,
+   "g_untilted_over_g": 1.0
+  },
+  {
+   "pot": "flat",
+   "sigma": 1e-12,
+   "dq_tilted": 6.216e-62,
+   "dq_untilted": -6.943e-17,
+   "tilt_share_of_A": 7.437e-16,
+   "Lam_sig2_over_rho2": 7.436e-16,
+   "edge_over_pred": 1.00014,
+   "Gamma_bg": 0.3333,
+   "Gamma_edge": 0.3334,
+   "Gamma_ripple": 0.3333,
+   "outside_share": 0.002946,
+   "g_untilted_over_g": 1.0
+  },
+  {
+   "pot": "order6",
+   "sigma": 0.0001,
+   "dq_tilted": 6.223e-62,
+   "dq_untilted": -3.098e-07,
+   "tilt_share_of_A": 1.576e-07,
+   "Lam_sig2_over_rho2": 1.149e-07,
+   "edge_over_pred": 1.34293,
+   "Gamma_bg": 0.3334,
+   "Gamma_edge": 0.4462,
+   "Gamma_ripple": 0.2203,
+   "outside_share": 0.01112,
+   "g_untilted_over_g": 1.000000341
+  },
+  {
+   "pot": "order6",
+   "sigma": 1e-08,
+   "dq_tilted": 0.0,
+   "dq_untilted": -5.633e-13,
+   "tilt_share_of_A": 2.311e-12,
+   "Lam_sig2_over_rho2": 2.281e-12,
+   "edge_over_pred": 1.01554,
+   "Gamma_bg": 0.3727,
+   "Gamma_edge": 0.3785,
+   "Gamma_ripple": 0.2488,
+   "outside_share": 0.01195,
+   "g_untilted_over_g": 1.0
+  },
+  {
+   "pot": "order6",
+   "sigma": 1e-12,
+   "dq_tilted": 1.494e-61,
+   "dq_untilted": -6.552e-19,
+   "tilt_share_of_A": 4.863e-18,
+   "Lam_sig2_over_rho2": 4.857e-18,
+   "edge_over_pred": 1.00141,
+   "Gamma_bg": 0.3748,
+   "Gamma_edge": 0.3753,
+   "Gamma_ripple": 0.2499,
+   "outside_share": 0.01197,
+   "g_untilted_over_g": 1.0
+  }
+ ],
+ "wrong": [
+  {
+   "pot": "pendulum",
+   "sigmas": [
+    0.0001,
+    1e-06,
+    1e-08,
+    1e-10,
+    1e-12
+   ],
+   "table": {
+    "right": [
+     1.2985,
+     1.1554,
+     1.1031,
+     1.0762,
+     1.06
+    ],
+    "no tilt": [
+     1.2986,
+     1.1554,
+     1.1031,
+     1.0762,
+     1.06
+    ],
+    "e^Lam squared": [
+     3.2551,
+     26.158,
+     267.71,
+     2789.5,
+     28969.0
+    ],
+    "e^Lam sqrt": [
+     1.4647,
+     1.1988,
+     1.1156,
+     1.08,
+     1.0612
+    ],
+    "r exponent 1/(n+1)": [
+     26.296,
+     136.77,
+     677.99,
+     3298.6,
+     15884.0
+    ],
+    "r exponent 3/(2(n+2))": [
+     115.75,
+     1372.5,
+     15147.0,
+     162800.0,
+     1722600.0
+    ],
+    "ripple along w": [
+     60696.0,
+     7433800.0,
+     858390000.0,
+     95971000000.0,
+     10513000000000.0
+    ]
+   }
+  },
+  {
+   "pot": "flat",
+   "sigmas": [
+    0.0001,
+    1e-06,
+    1e-08,
+    1e-10,
+    1e-12
+   ],
+   "table": {
+    "right": [
+     2.984,
+     2.1625,
+     1.9425,
+     1.8382,
+     1.7774
+    ],
+    "no tilt": [
+     2.984,
+     2.1625,
+     1.9425,
+     1.8382,
+     1.7774
+    ],
+    "e^Lam squared": [
+     3.0475,
+     7.051,
+     27.717,
+     124.47,
+     577.27
+    ],
+    "e^Lam sqrt": [
+     4.1337,
+     2.5216,
+     2.0875,
+     1.9004,
+     1.8048
+    ],
+    "r exponent 1/(n+1)": [
+     11.538,
+     21.789,
+     40.603,
+     75.643,
+     140.88
+    ],
+    "r exponent 3/(2(n+2))": [
+     59.537,
+     327.58,
+     1638.8,
+     7998.5,
+     38576.0
+    ],
+    "ripple along w": [
+     1893300.0,
+     1151500000.0,
+     647490000000.0,
+     348740000000000.0,
+     1.8279e+17
+    ]
+   }
+  }
+ ],
+ "cited": {
+  "right_first": 1.2985,
+  "right_last": 1.06,
+  "growth_min": 604.0462427745665,
+  "growth_max": 173207460.1291683
+ }
+}

@@ -1,0 +1,3 @@
+b=+0.0000 c4=1 sig=1e-06  Gauss 1.00000  comb 0.51975  comb/(sqrt(c4) pendulum) 1.0000  g sqrt(l)/sqrt(c4) 1.932 | proved 0.01914  comb/proved 27.1  main-term ratio 23.1  rem/Gamma -5.3e-07  Gamma/(M4 sig^2) 7.87e+03
+b=+0.2500 c4=4 sig=1e-06  Gauss 2.00000  comb 1.09123  comb/(sqrt(c4) pendulum) 1.0498  g sqrt(l)/sqrt(c4) 2.028 | proved 0.03912  comb/proved 27.9  main-term ratio 23.7  rem/Gamma -1.0e-06  Gamma/(M4 sig^2) 5.03e+03
+b=-0.0625 c4=0.25 sig=1e-06  Gauss 0.50000  comb 0.24823  comb/(sqrt(c4) pendulum) 0.9552  g sqrt(l)/sqrt(c4) 1.845 | proved 0.00826  comb/proved 30.0  main-term ratio 24.3  rem/Gamma -2.8e-07  Gamma/(M4 sig^2) 1.37e+03

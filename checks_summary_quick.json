@@ -1,0 +1,67 @@
+{
+ "lines_random_states": {
+  "states": 175,
+  "max_ratio": {
+   "CS": 0.6944421921332219,
+   "glaeser_E3": 0.15411365124701873,
+   "L10": 0.4355166590466571,
+   "Iz_le_J": 0.9440411999523919,
+   "Jp_le_J": 0.9381352885635016,
+   "E3": 0.9356899372243632,
+   "Rprime": 0.6136836444668522,
+   "lemma4_first": 0.01877580599637391,
+   "lemma4_second": 0.007743526862279897
+  },
+  "wrong_version_without_log_max_ratio": 1.73514675707515
+ },
+ "adversarial_at_sigma0": {
+  "pendulum": {
+   "sigma": 4.1e-05,
+   "max_remainder_over_Gamma": 1.4170974494208133e-05,
+   "min_g_over_proved_bound": 35.76795032322396
+  },
+  "flat": {
+   "sigma": 7.9e-10,
+   "max_remainder_over_Gamma": 1.3073277739855022e-26,
+   "min_g_over_proved_bound": 737366857464419.5
+  }
+ },
+ "remainder_over_Gamma_at_1e-2_max": 0.00012413114250582806,
+ "flat_top_comb_search": {
+  "rows": [
+   {
+    "sigma": 0.001,
+    "g_found": 0.0891591074669388,
+    "over_lower": 160.5403412342642,
+    "over_upper": 0.7488586214256574,
+    "remainder_over_Gamma": 5.479446701953722e-05
+   },
+   {
+    "sigma": 1e-05,
+    "g_found": 0.012737961807506634,
+    "over_lower": 138.3944833074859,
+    "over_upper": 0.49659315713681185,
+    "remainder_over_Gamma": 1.550616070228474e-07,
+    "apparent_power": 0.42253288494960994
+   }
+  ],
+  "min_over_lower": 138.3944833074859,
+  "max_over_upper": 0.7488586214256574
+ },
+ "search_reaches_gaussian_floor_max_rel": 4.0261921354645125e-05,
+ "family_Vb": {
+  "ratio_to_sqrtc4_pendulum_min": 0.9551821856080182,
+  "ratio_to_sqrtc4_pendulum_max": 1.0497731832601427,
+  "comb_over_proved_min": 27.14933551077369
+ },
+ "files": [
+  "src/class_F2/out/u3_family_quick.json",
+  "src/independent_check/out/u6_break_extra_quick.json",
+  "src/independent_check/out/u6_break_flat0_quick.json",
+  "src/independent_check/out/u6_break_flat2_quick.json",
+  "src/independent_check/out/u6_break_pend0_quick.json",
+  "src/independent_check/out/u6_break_pend2_quick.json",
+  "src/independent_check/out/u6_check_quick.json",
+  "src/order_n/out/u5_search_flat_quick.json"
+ ]
+}

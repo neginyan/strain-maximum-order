@@ -1,0 +1,14 @@
+   (G: best of the random pre-screen 0.01475)
+G  lemma4  pendulum  sigma=1.0e-02   450 evals     4 s | lemma4 0.0193  CS 0.10  L10 0.25  R' 0.00  |E2+R'|/Gamma 0.000279  J/J0 4.97e+03  outside  g/bound 3962  sJg/((1-d)Gamma) 1.33296
+   (G: best of the random pre-screen 1.122e-06)
+G  rem     pendulum  sigma=4.1e-05   450 evals     8 s | lemma4 0.00711  CS 0.07  L10 0.16  R' 0.36  |E2+R'|/Gamma 1.88e-06  J/J0 4.83e+03  outside  g/bound 8.622e+04  sJg/((1-d)Gamma) 1.33334
+T  rem     pendulum  sigma=4.1e-05   330 evals   103 s | lemma4 0.000493  CS 0.08  L10 0.14  R' 0.31  |E2+R'|/Gamma 6.09e-07  J/J0 4.25e+03  outside  g/bound 1947  sJg/((1-d)Gamma) 1.33333
+   (G: best of the random pre-screen 0.009465)
+G  lemma4  flat      sigma=1.0e-02   450 evals     6 s | lemma4 0.0164  CS 0.13  L10 0.15  R' 0.01  |E2+R'|/Gamma 0.000475  J/J0 6.77e+04  outside  g/bound 6.966e+04  sJg/((1-d)Gamma) 1.33270
+   (G: best of the random pre-screen 2.699e-11)
+G  rem     flat      sigma=7.9e-10   450 evals     7 s | lemma4 0.0115  CS 0.10  L10 0.20  R' 0.13  |E2+R'|/Gamma 5.2e-11  J/J0 4.47e+04  outside  g/bound 2.507e+14  sJg/((1-d)Gamma) 1.33333
+   (G: best of the random pre-screen 1.844)
+G  nolog   pendulum  sigma=1.0e-02   450 evals     2 s | lemma4 0.00204  CS 0.02  L10 0.47  R' 0.03  |E2+R'|/Gamma 2.75e-05  J/J0 1.2e+04  outside  g/bound 3701  sJg/((1-d)Gamma) 1.33330
+   (G: best of the random pre-screen 0.0002129)
+G  rem     pendulum  sigma=1.0e-02   450 evals     8 s | lemma4 0.0176  CS 0.10  L10 0.09  R' 0.11  |E2+R'|/Gamma 0.000396  J/J0 3.96e+03  outside  g/bound 1577  sJg/((1-d)Gamma) 1.33281
+U6 BREAK DONE (169 s)

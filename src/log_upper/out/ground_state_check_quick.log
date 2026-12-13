@@ -1,0 +1,18 @@
+(a) n=2: F (bracket of Thm 8 without envelope) = 1.136111111111e+00, Rayleigh quotient / sigma = 1.136111111111e+00, rel diff 2.2e-16
+(a) n=4: F (bracket of Thm 8 without envelope) = 1.111617361111e-02, Rayleigh quotient / sigma = 1.111617361111e-02, rel diff 3.3e-16
+(a) n=6: F (bracket of Thm 8 without envelope) = 1.111111114528e-02, Rayleigh quotient / sigma = 1.111111114528e-02, rel diff 1.1e-16
+(b) pendulum: exact Gamma/(sigma J) of the state, E0(H)/sigma with phi = 2 sin^2(z/2), and their ratio (zeta = 1/ln(1/xi))
+    sigma=1e-6: Gamma/(sigma J) = 2.806487e-01, E0/sigma = 2.622811e-01, ratio 1.07003  (envelope weight zeta = 0.1460)
+    sigma=1e-10: Gamma/(sigma J) = 1.851825e-01, E0/sigma = 1.777206e-01, ratio 1.04199  (envelope weight zeta = 0.0857)
+    sigma=1e-20: Gamma/(sigma J) = 1.172558e-01, E0/sigma = 1.148283e-01, ratio 1.02114  (envelope weight zeta = 0.0427)
+    sigma=1e-40: Gamma/(sigma J) = 7.844510e-02, E0/sigma = 7.761719e-02, ratio 1.01067  (envelope weight zeta = 0.0214)
+(c) n = 2, phi = (c4/2) z^2 with c4 = 1: E0/sigma * sqrt(ln 1/sigma) with Lam = (1/2) ln(1/sigma)
+    ln(1/sigma) = 23.0: 0.70710678   (sqrt(c4/2) = 0.70710678)
+    ln(1/sigma) = 230.3: 0.70710678   (sqrt(c4/2) = 0.70710678)
+    ln(1/sigma) = 2302.6: 0.70710678   (sqrt(c4/2) = 0.70710678)
+    finite differences: E0 = 4.99999566e-04, sqrt(a/4) = 5.00000000e-04
+(d) ground energy of -d^2/du^2 + (1/2) u^n: best Gaussian trial vs true ground state
+    n=2: Gaussian 0.707107, true 0.707107, the constant would drop by the factor 1.0000
+    n=4: Gaussian 0.858536, true 0.841610, the constant would drop by the factor 0.9803
+    n=6: Gaussian 1.026690, true 0.962660, the constant would drop by the factor 0.9376
+GROUND STATE CHECK DONE

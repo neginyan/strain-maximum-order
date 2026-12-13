@@ -1,0 +1,28 @@
+== pendulum (n = 2): kappa = 1/2, L0 = 99/100 L, rho1 = 7.692e-3; range 0 < sigma <= 4.101e-05 (paper sigma0 = 4.1e-5)
+   Lambda >= 2.883, eps0 <= 0.2366, eta <= 0.02938, J <= 1.431e-04, delta: Theorem 22 0.2831, direct 0.068 -> delta_u = 0.068
+   g(state) <= 0.6733 sigma^(0/4) / Lambda_*(sigma)^(2/4)
+   g(state) <= 0.9521 sigma^(0/4) / (ln(1/sigma) - 4.336)^(2/4)
+   g(state) <= 1.4155 sigma^(0/4) / (ln(1/sigma) + 2.643)^(2/4)        [lower bound of the paper: 0.0685; ratio <= 20.7]
+   g(state) <= 2.11 sigma^(0/4) / Lambda(sigma)^(2/4)   (Lambda of the paper; Lambda_* >= 0.1018 Lambda)
+   asymptotic constants: upper 0.7072, lower (Theorem 10) 0.12499, ratio <= 5.66
+   wide range 0 < sigma <= 4.532e-04 (rho1 = 3e-2): g(state) <= 1.1613 sigma^(0/4) / (ln(1/sigma) - 4.655)^(2/4),  delta_u = 0.1826, eta <= 0.13385;  Gaussian state: 1.0001 sigma^(0/4)
+   the two interval arithmetics agree
+== flat (n = 4): kappa = 3/10, L0 = 99/100 L, rho1 = 9.483e-4; range 0 < sigma <= 7.902e-10 (paper sigma0 = 7.9e-10)
+   Lambda >= 4.4655, eps0 <= 0.1073, eta <= 0.0067, J <= 5.551e-06, delta: Theorem 22 0.186, direct 0.0282 -> delta_u = 0.0282
+   g(state) <= 0.5825 sigma^(2/6) / Lambda_*(sigma)^(4/6)
+   g(state) <= 1.2117 sigma^(2/6) / (ln(1/sigma) - 7.563)^(4/6)
+   g(state) <= 1.7675 sigma^(2/6) / (ln(1/sigma) + 2.643)^(4/6)        [lower bound of the paper: 0.0250; ratio <= 70.7]
+   g(state) <= 3.0098 sigma^(2/6) / Lambda(sigma)^(4/6)   (Lambda of the paper; Lambda_* >= 0.08514 Lambda)
+   asymptotic constants: upper 0.9828, lower (Theorem 10) 0.03937, ratio <= 24.97
+   wide range 0 < sigma <= 4.175e-06 (rho1 = 2e-2): g(state) <= 1.7815 sigma^(2/6) / (ln(1/sigma) - 8.137)^(4/6),  delta_u = 0.2943, eta <= 0.17588;  Gaussian state: 1.1906 sigma^(2/6)
+   the two interval arithmetics agree
+== order6 (n = 6): kappa = 1/5, L0 = 99/100 L, rho1 = 1.832e-4; range 0 < sigma <= 1.302e-15 (paper sigma0 = 1.3e-15)
+   Lambda >= 5.7041, eps0 <= 0.0578, eta <= 0.00209, J <= 3.962e-07, delta: Theorem 22 0.1383, direct 0.0126 -> delta_u = 0.0126
+   g(state) <= 0.5649 sigma^(4/8) / Lambda_*(sigma)^(6/8)
+   g(state) <= 1.5976 sigma^(4/8) / (ln(1/sigma) - 11.458)^(6/8)
+   g(state) <= 2.2919 sigma^(4/8) / (ln(1/sigma) + 2.643)^(6/8)        [lower bound of the paper: 0.0091; ratio <= 251.9]
+   g(state) <= 4.1713 sigma^(4/8) / Lambda(sigma)^(6/8)   (Lambda of the paper; Lambda_* >= 0.06953 Lambda)
+   asymptotic constants: upper 1.3732, lower (Theorem 10) 0.01551, ratio <= 88.54
+   wide range 0 < sigma <= 6.320e-09 (rho1 = 1e-2): g(state) <= 2.3462 sigma^(4/8) / (ln(1/sigma) - 12.062)^(6/8),  delta_u = 0.3139, eta <= 0.13419;  Gaussian state: 1.3732 sigma^(4/8)
+   the two interval arithmetics agree
+CERTIFICATE PASS

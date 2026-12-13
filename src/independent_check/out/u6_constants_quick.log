@@ -1,0 +1,67 @@
+PASS  phi = (2/3)(1 - cos z)^2 and phi = (2/5)(1 - cos z)^3 (max deviation 9.2e-41, 9.2e-41 at 400 points, 40 digits)
+PASS  terrain flat  C2 : enclosure here 2.520052 <= U5 2.5216
+PASS  terrain flat  G1 : enclosure here 1.372223 <= U5 1.3732
+PASS  terrain flat  M4 : enclosure here 2.666667 <= U5 2.6667
+PASS  terrain flat  G3 : enclosure here 1.732052 <= U5 1.7338
+PASS  terrain loc   C2 : enclosure here 2.450555 <= U5 2.4506
+PASS  terrain loc   G1 : enclosure here 0.456178 <= U5 0.4562
+PASS  terrain loc   c1 : enclosure here 60.464757 <= U5 71.1400
+PASS  terrain o6    C2 : enclosure here 2.978505 <= U5 2.9811
+PASS  terrain o6    G1 : enclosure here 1.585979 <= U5 1.5873
+PASS  terrain o6    M4 : enclosure here 4.800000 <= U5 4.8000
+PASS  terrain o6    G3 : enclosure here 2.484521 <= U5 2.4883
+PASS  flat top C2: closed form (1000/243) sqrt(3/8) = 2.520051 inside the enclosure 2.520052
+      (true values on a fine grid, for information: flat M4 2.666667 G3 1.732051 G1 1.372222;  chi_4: C2 2.4506, c1 60.464)
+
+case                                          n      c_n        c    J0 max   J0 (U5)    s0 max   s0 (U5)    sA max   sA (U5)   rB(U5)      C'
+flat-top pendulum, psi = -V'                  4  0.05678  0.02501 1.019e-05 1.010e-05  7.94e-10  7.90e-10  1.21e-15  1.20e-15   0.2494  2.6426
+PASS  flat-top pendulum, psi = -V': c_n 0.0567781 here (interval lower end 0.0567781), 0.05678 in U5
+PASS  flat-top pendulum, psi = -V': c 0.0250064 here (interval lower end 0.0250064), 0.02501 in U5
+PASS  flat-top pendulum, psi = -V': U5's J0, sigma1, sigma0, sigma0_A are below the largest admissible values found here (1.02e-05, 0.0171, 7.94e-10, 1.21e-15)
+PASS  flat-top pendulum, psi = -V': interval certification of all 19 inequalities at U5's parameters (route B: [True, True, True, True], route A: [True, True, True, True, True])
+flat-top pendulum, psi = -V', delta = 1/2     4  0.05678  0.01667 4.229e-05 4.220e-05  7.58e-09  7.50e-09  1.10e-14  1.10e-14   0.4976  2.6426
+PASS  flat-top pendulum, psi = -V', delta = 1/2: c_n 0.0567781 here (interval lower end 0.0567781), 0.05678 in U5
+PASS  flat-top pendulum, psi = -V', delta = 1/2: c 0.0166709 here (interval lower end 0.0166709), 0.01667 in U5
+PASS  flat-top pendulum, psi = -V', delta = 1/2: U5's J0, sigma1, sigma0, sigma0_A are below the largest admissible values found here (4.23e-05, 0.0171, 7.58e-09, 1.1e-14)
+PASS  flat-top pendulum, psi = -V', delta = 1/2: interval certification of all 19 inequalities at U5's parameters (route B: [True, True, True, True], route A: [True, True, True, True, True])
+flat-top pendulum, localised chi_4 (r = 1)    4  0.06024  0.02653 1.019e-05 1.010e-05  8.71e-10  8.70e-10  1.33e-15  1.30e-15   0.2498  2.6426
+PASS  flat-top pendulum, localised chi_4 (r = 1): c_n 0.0602391 here (interval lower end 0.0602391), 0.06024 in U5
+PASS  flat-top pendulum, localised chi_4 (r = 1): c 0.0265307 here (interval lower end 0.0265307), 0.02653 in U5
+PASS  flat-top pendulum, localised chi_4 (r = 1): U5's J0, sigma1, sigma0, sigma0_A are below the largest admissible values found here (1.02e-05, 0.00291, 8.71e-10, 1.33e-15)
+PASS  flat-top pendulum, localised chi_4 (r = 1): interval certification of all 19 inequalities at U5's parameters (route B: [True, True, True, True], route A: [True, True, True, True, True])
+order-6 pendulum, psi = -V'                   6  0.02215  0.00913 1.324e-06 1.320e-06  1.37e-15  1.30e-15  2.61e-24  2.60e-24   0.2451  2.6426
+PASS  order-6 pendulum, psi = -V': c_n 0.0221463 here (interval lower end 0.0221463), 0.02215 in U5
+PASS  order-6 pendulum, psi = -V': c 0.0091258 here (interval lower end 0.0091258), 0.00913 in U5
+PASS  order-6 pendulum, psi = -V': U5's J0, sigma1, sigma0, sigma0_A are below the largest admissible values found here (1.32e-06, 0.0503, 1.37e-15, 2.61e-24)
+PASS  order-6 pendulum, psi = -V': interval certification of all 19 inequalities at U5's parameters (route B: [True, True, True, True], route A: [True, True, True, True, True])
+pendulum, c_X of U3 Theorem 3                 2  0.13629  0.06857 1.105e-04 1.100e-04  4.19e-05  4.10e-05  2.23e-08  2.20e-08   0.2464  2.6426
+PASS  pendulum, c_X of U3 Theorem 3: c_n 0.1362949 here (interval lower end 0.1362949), 0.13629 in U5
+PASS  pendulum, c_X of U3 Theorem 3: c 0.0685720 here (interval lower end 0.0685720), 0.06857 in U5
+PASS  pendulum, c_X of U3 Theorem 3: U5's J0, sigma1, sigma0, sigma0_A are below the largest admissible values found here (0.00011, 0.0183, 4.19e-05, 2.23e-08)
+PASS  pendulum, c_X of U3 Theorem 3: interval certification of all 19 inequalities at U5's parameters (route B: [True, True, True, True], route A: [True, True, True, True, True])
+pendulum, Theorem 13 at n = 2                 2  0.11128  0.05599 1.105e-04 1.100e-04  3.39e-05  3.30e-05  1.82e-08  1.80e-08   0.2454  2.6426
+PASS  pendulum, Theorem 13 at n = 2: c_n 0.1112843 here (interval lower end 0.1112843), 0.11128 in U5
+PASS  pendulum, Theorem 13 at n = 2: c 0.0559888 here (interval lower end 0.0559888), 0.05599 in U5
+PASS  pendulum, Theorem 13 at n = 2: U5's J0, sigma1, sigma0, sigma0_A are below the largest admissible values found here (0.00011, 0.0224, 3.39e-05, 1.82e-08)
+PASS  pendulum, Theorem 13 at n = 2: interval certification of all 19 inequalities at U5's parameters (route B: [True, True, True, True], route A: [True, True, True, True, True])
+PASS  C': paper L 2.989175, U5 2.642596, difference 0.346579 = (1/2) ln 2 = 0.346574 up to 5.1e-06 (sigma0^2 against 1e-4)
+PASS  Corollary 8 at n = 2, nu = c4 = 1: 0.125000000000000 = 1/8 (sqrt(nu c4)/8)
+PASS  n = 4: 64 q_4 = 24.6336 (U5: 24.63)
+PASS  flat-top: asymptotic 0.039373 (U5 0.03937), upper C_n 1.190551 (U5 1.1906), ratio 30.24
+PASS  order-6: asymptotic 0.015510 (U5 0.01551), upper C_n 1.373178 (U5 1.3732), ratio 88.53
+PASS  pendulum: asymptotic 0.125000 (U5 0.12500), upper C_n 1.000000 (U5 1.0000), ratio 8.00
+PASS  n = 4: upper/lower = 23.076 nu^(-2/3) (U5: 23.1)
+PASS  n = 2: both sides scale like c^(2/(n+2))
+PASS  n = 4: both sides scale like c^(2/(n+2))
+PASS  n = 6: both sides scale like c^(2/(n+2))
+
+rounding of lower bounds in U5's table (the theorem statements use the safe values 0.0250, 0.0091, 0.0685):
+  flat-top pendulum, psi = -V': c_n printed 0.05678 in U5, certified lower end 0.0567781 (rounded to nearest, not down)
+  flat-top pendulum, psi = -V': c printed 0.02501 in U5, certified lower end 0.0250064 (rounded to nearest, not down)
+  flat-top pendulum, psi = -V', delta = 1/2: c_n printed 0.05678 in U5, certified lower end 0.0567781 (rounded to nearest, not down)
+  flat-top pendulum, localised chi_4 (r = 1): c_n printed 0.06024 in U5, certified lower end 0.0602391 (rounded to nearest, not down)
+  order-6 pendulum, psi = -V': c_n printed 0.02215 in U5, certified lower end 0.0221463 (rounded to nearest, not down)
+  order-6 pendulum, psi = -V': c printed 0.00913 in U5, certified lower end 0.0091258 (rounded to nearest, not down)
+  pendulum, Theorem 13 at n = 2: c printed 0.05599 in U5, certified lower end 0.0559888 (rounded to nearest, not down)
+
+ALL U6 CONSTANT CHECKS PASS

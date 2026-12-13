@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this repository."
+title: "Verification code for: The order of the strain maximum decides how closely Gaussian coarse-graining can approach the maximal strain rate"
+authors:
+  - family-names: Namba
+    given-names: Taishi
+    affiliation: "Independent Researcher, Atsugi, Kanagawa, Japan"
+    orcid: "https://orcid.org/0009-0002-7098-970X"
+license: MIT
+repository-code: "https://github.com/neginyan/strain-maximum-order"
+# doi: "10.5281/zenodo.XXXXXXX"   # to be added after the Zenodo release
+keywords:
+  - coarse-grained entropy
+  - arrow of time
+  - Fisher information
+  - de Bruijn identity
+  - Hamiltonian flow
+  - interval arithmetic

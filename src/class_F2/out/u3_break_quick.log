@@ -1,0 +1,24 @@
+A=0.00 phi_max=2.00:  smallest sigma*g over thin Gaussians at the well = +1.0000 (closed form), +1.0000 (evaluator);  prediction 1 - 2A = +1.00  ->  g > 0
+A=0.30 phi_max=3.20:  smallest sigma*g over thin Gaussians at the well = +0.4250 (closed form), +0.4250 (evaluator);  prediction 1 - 2A = +0.40  ->  g > 0
+A=0.45 phi_max=3.80:  smallest sigma*g over thin Gaussians at the well = +0.1359 (closed form), +0.1359 (evaluator);  prediction 1 - 2A = +0.10  ->  g > 0
+A=0.50 phi_max=4.00:  smallest sigma*g over thin Gaussians at the well = +0.0396 (closed form), +0.0396 (evaluator);  prediction 1 - 2A = +0.00  ->  g > 0
+A=0.55 phi_max=4.20:  smallest sigma*g over thin Gaussians at the well = -0.0568 (closed form), -0.0568 (evaluator);  prediction 1 - 2A = -0.10  ->  g < 0: THE LAW BREAKS
+A=0.70 phi_max=4.80:  smallest sigma*g over thin Gaussians at the well = -0.3459 (closed form), -0.3459 (evaluator);  prediction 1 - 2A = -0.40  ->  g < 0: THE LAW BREAKS
+A=1.00 phi_max=6.00:  smallest sigma*g over thin Gaussians at the well = -0.9240 (closed form), -0.9240 (evaluator);  prediction 1 - 2A = -1.00  ->  g < 0: THE LAW BREAKS
+constant force eps = 0.37 (V'^2 <= C2 phi fails at the top, since V'(0) = eps): largest change of R over 12 mixtures = 2.2e-16
+c4=1      sigma=1e-04: Gaussian floor 0.99993   sqrt(c4) = 1.00000   (3/4)(|c6| sigma)^(1/3) = 0.03481   [crossover c4 ~ (c6 sigma)^(2/3) = 2.2e-03]
+c4=1      sigma=1e-06: Gaussian floor 1.00000   sqrt(c4) = 1.00000   (3/4)(|c6| sigma)^(1/3) = 0.00750   [crossover c4 ~ (c6 sigma)^(2/3) = 1.0e-04]
+c4=1      sigma=1e-08: Gaussian floor 1.00000   sqrt(c4) = 1.00000   (3/4)(|c6| sigma)^(1/3) = 0.00162   [crossover c4 ~ (c6 sigma)^(2/3) = 4.6e-06]
+c4=0.1    sigma=1e-04: Gaussian floor 0.31709   sqrt(c4) = 0.31623   (3/4)(|c6| sigma)^(1/3) = 0.05285   [crossover c4 ~ (c6 sigma)^(2/3) = 5.0e-03]
+c4=0.1    sigma=1e-06: Gaussian floor 0.31624   sqrt(c4) = 0.31623   (3/4)(|c6| sigma)^(1/3) = 0.01139   [crossover c4 ~ (c6 sigma)^(2/3) = 2.3e-04]
+c4=0.1    sigma=1e-08: Gaussian floor 0.31623   sqrt(c4) = 0.31623   (3/4)(|c6| sigma)^(1/3) = 0.00245   [crossover c4 ~ (c6 sigma)^(2/3) = 1.1e-05]
+c4=0.01   sigma=1e-04: Gaussian floor 0.10843   sqrt(c4) = 0.10000   (3/4)(|c6| sigma)^(1/3) = 0.05503   [crossover c4 ~ (c6 sigma)^(2/3) = 5.4e-03]
+c4=0.01   sigma=1e-06: Gaussian floor 0.10010   sqrt(c4) = 0.10000   (3/4)(|c6| sigma)^(1/3) = 0.01186   [crossover c4 ~ (c6 sigma)^(2/3) = 2.5e-04]
+c4=0.01   sigma=1e-08: Gaussian floor 0.10000   sqrt(c4) = 0.10000   (3/4)(|c6| sigma)^(1/3) = 0.00255   [crossover c4 ~ (c6 sigma)^(2/3) = 1.2e-05]
+c4=0.001  sigma=1e-04: Gaussian floor 0.06179   sqrt(c4) = 0.03162   (3/4)(|c6| sigma)^(1/3) = 0.05524   [crossover c4 ~ (c6 sigma)^(2/3) = 5.4e-03]
+c4=0.001  sigma=1e-06: Gaussian floor 0.03257   sqrt(c4) = 0.03162   (3/4)(|c6| sigma)^(1/3) = 0.01190   [crossover c4 ~ (c6 sigma)^(2/3) = 2.5e-04]
+c4=0.001  sigma=1e-08: Gaussian floor 0.03163   sqrt(c4) = 0.03162   (3/4)(|c6| sigma)^(1/3) = 0.00256   [crossover c4 ~ (c6 sigma)^(2/3) = 1.2e-05]
+c4=0      sigma=1e-04: Gaussian floor 0.05522   sqrt(c4) = 0.00000   (3/4)(|c6| sigma)^(1/3) = 0.05526   [crossover c4 ~ (c6 sigma)^(2/3) = 5.4e-03]
+c4=0      sigma=1e-06: Gaussian floor 0.01191   sqrt(c4) = 0.00000   (3/4)(|c6| sigma)^(1/3) = 0.01191   [crossover c4 ~ (c6 sigma)^(2/3) = 2.5e-04]
+c4=0      sigma=1e-08: Gaussian floor 0.00256   sqrt(c4) = 0.00000   (3/4)(|c6| sigma)^(1/3) = 0.00256   [crossover c4 ~ (c6 sigma)^(2/3) = 1.2e-05]
+U3 BREAK ATTEMPTS DONE

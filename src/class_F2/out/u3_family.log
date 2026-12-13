@@ -1,0 +1,16 @@
+b=+0.0000 c4=1 sig=1e-04  Gauss 0.99993  comb 0.75337  comb/(sqrt(c4) pendulum) 1.0000  g sqrt(l)/sqrt(c4) 2.286 | proved 0.02256  comb/proved 33.4  main-term ratio 28.4  rem/Gamma -3.5e-05  Gamma/(M4 sig^2) 3.96e+02
+b=+0.0000 c4=1 sig=1e-06  Gauss 1.00000  comb 0.51975  comb/(sqrt(c4) pendulum) 1.0000  g sqrt(l)/sqrt(c4) 1.932 | proved 0.01914  comb/proved 27.1  main-term ratio 23.1  rem/Gamma -5.3e-07  Gamma/(M4 sig^2) 7.88e+03
+b=+0.0000 c4=1 sig=1e-08  Gauss 1.00000  comb 0.39776  comb/(sqrt(c4) pendulum) 1.0000  g sqrt(l)/sqrt(c4) 1.707 | proved 0.01692  comb/proved 23.5  main-term ratio 20.0  rem/Gamma -3.6e-09  Gamma/(M4 sig^2) 1.48e+05
+b=+0.2500 c4=4 sig=1e-04  Gauss 1.99970  comb 1.60842  comb/(sqrt(c4) pendulum) 1.0675  g sqrt(l)/sqrt(c4) 2.441 | proved 0.04650  comb/proved 34.6  main-term ratio 29.4  rem/Gamma -6.5e-05  Gamma/(M4 sig^2) 2.53e+02
+b=+0.2500 c4=4 sig=1e-06  Gauss 2.00000  comb 1.09123  comb/(sqrt(c4) pendulum) 1.0498  g sqrt(l)/sqrt(c4) 2.028 | proved 0.03912  comb/proved 27.9  main-term ratio 23.7  rem/Gamma -1.0e-06  Gamma/(M4 sig^2) 5.03e+03
+b=+0.2500 c4=4 sig=1e-08  Gauss 2.00000  comb 0.82380  comb/(sqrt(c4) pendulum) 1.0356  g sqrt(l)/sqrt(c4) 1.768 | proved 0.03442  comb/proved 23.9  main-term ratio 20.3  rem/Gamma -1.1e-08  Gamma/(M4 sig^2) 9.58e+04
+b=+0.0833 c4=2 sig=1e-04  Gauss 1.41404  comb 1.10036  comb/(sqrt(c4) pendulum) 1.0328  g sqrt(l)/sqrt(c4) 2.361 | proved 0.03691  comb/proved 29.8  main-term ratio 25.3  rem/Gamma -4.7e-05  Gamma/(M4 sig^2) 3.16e+02
+b=+0.0833 c4=2 sig=1e-06  Gauss 1.41421  comb 0.75287  comb/(sqrt(c4) pendulum) 1.0243  g sqrt(l)/sqrt(c4) 1.979 | proved 0.03132  comb/proved 24.0  main-term ratio 20.4  rem/Gamma -7.3e-07  Gamma/(M4 sig^2) 6.29e+03
+b=+0.0833 c4=2 sig=1e-08  Gauss 1.41421  comb 0.57231  comb/(sqrt(c4) pendulum) 1.0174  g sqrt(l)/sqrt(c4) 1.737 | proved 0.02769  comb/proved 20.7  main-term ratio 17.6  rem/Gamma -1.0e-08  Gamma/(M4 sig^2) 1.19e+05
+b=-0.0417 c4=0.5 sig=1e-04  Gauss 0.70716  comb 0.51664  comb/(sqrt(c4) pendulum) 0.9698  g sqrt(l)/sqrt(c4) 2.217 | proved 0.01429  comb/proved 36.2  main-term ratio 29.8  rem/Gamma -2.5e-05  Gamma/(M4 sig^2) 1.36e+02
+b=-0.0417 c4=0.5 sig=1e-06  Gauss 0.70711  comb 0.35905  comb/(sqrt(c4) pendulum) 0.9770  g sqrt(l)/sqrt(c4) 1.887 | proved 0.01212  comb/proved 29.6  main-term ratio 24.4  rem/Gamma -3.9e-07  Gamma/(M4 sig^2) 2.69e+03
+b=-0.0417 c4=0.5 sig=1e-08  Gauss 0.70711  comb 0.27655  comb/(sqrt(c4) pendulum) 0.9833  g sqrt(l)/sqrt(c4) 1.679 | proved 0.01072  comb/proved 25.8  main-term ratio 21.3  rem/Gamma 2.6e-09  Gamma/(M4 sig^2) 5.01e+04
+b=-0.0625 c4=0.25 sig=1e-04  Gauss 0.50026  comb 0.35571  comb/(sqrt(c4) pendulum) 0.9443  g sqrt(l)/sqrt(c4) 2.159 | proved 0.00973  comb/proved 36.5  main-term ratio 29.5  rem/Gamma -1.8e-05  Gamma/(M4 sig^2) 7.16e+01
+b=-0.0625 c4=0.25 sig=1e-06  Gauss 0.50000  comb 0.24823  comb/(sqrt(c4) pendulum) 0.9552  g sqrt(l)/sqrt(c4) 1.845 | proved 0.00826  comb/proved 30.0  main-term ratio 24.3  rem/Gamma -2.8e-07  Gamma/(M4 sig^2) 1.37e+03
+b=-0.0625 c4=0.25 sig=1e-08  Gauss 0.50000  comb 0.19235  comb/(sqrt(c4) pendulum) 0.9672  g sqrt(l)/sqrt(c4) 1.651 | proved 0.00730  comb/proved 26.3  main-term ratio 21.3  rem/Gamma 8.1e-09  Gamma/(M4 sig^2) 2.53e+04
+power check: pendulum values of stage U2 reproduced within 1.2e-05 (relative)

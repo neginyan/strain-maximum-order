@@ -1,0 +1,54 @@
+PASS  u6eval against u4eval.Eval (independent code, different grids) on 12 random states: max rel. difference 2.2e-11 (J, Gamma, E2, Xi^2, I_z, sigma J g two ways, E[phi st_p^2])
+  pendulum  sigma=1.0e-02  120 states: CS 0.64  glaeser_E3 0.17  L10 0.46  Iz_le_J 0.97  Jp_le_J 0.88  J_le_2 0.9  lemma4_first 0.0098  Rprime 0.6  E3 0.88  lemma4_second 0.0037  wrong_nolog 1.8  wrong_no_e3 0.014  wrong_J0LW 0.32  rem_over_Gamma 0.00015  quad 6.2e-12   | (sigma > sigma0: no claim)
+  pendulum  sigma=1.0e-03  120 states: CS 0.67  glaeser_E3 0.19  L10 0.44  Iz_le_J 0.96  Jp_le_J 0.88  J_le_2 0.69  lemma4_first 0.0083  Rprime 0.46  E3 0.85  lemma4_second 0.0031  wrong_nolog 1.7  wrong_no_e3 0.012  wrong_J0LW 0.24  rem_over_Gamma 1.4e-05  quad 1.8e-10   | (sigma > sigma0: no claim)
+  pendulum  sigma=4.1e-05  120 states: CS 0.66  glaeser_E3 0.16  L10 0.43  Iz_le_J 0.98  Jp_le_J 0.94  J_le_2 0.69  lemma4_first 0.0066  Rprime 0.59  E3 0.94  lemma4_second 0.0031  wrong_nolog 1.7  wrong_no_e3 0.0094  wrong_J0LW 0.24  rem_over_Gamma 4.7e-07  quad 3.5e-10   | sJg/((1-delta)Gamma) >= 1.3333, g/bound >= 137945.3
+  pendulum  sigma=1.0e-06  120 states: CS 0.71  glaeser_E3 0.19  L10 0.45  Iz_le_J 0.95  Jp_le_J 0.97  J_le_2 0.72  lemma4_first 0.019  Rprime 0.47  E3 0.87  lemma4_second 0.0077  wrong_nolog 1.8  wrong_no_e3 0.027  wrong_J0LW 0.71  rem_over_Gamma 3e-08  quad 3.4e-10   | sJg/((1-delta)Gamma) >= 1.3333, g/bound >= 2811838.7
+  flat      sigma=1.0e-02  120 states: CS 0.55  glaeser_E3 0.12  L10 0.46  Iz_le_J 0.97  Jp_le_J 0.88  J_le_2 0.9  lemma4_first 0.0056  Rprime 0.41  E3 0.58  lemma4_second 0.0014  wrong_nolog 1.8  wrong_no_e3 0.011  wrong_J0LW 0.51  rem_over_Gamma 0.00019  quad 4.7e-12   | (sigma > sigma0: no claim)
+  flat      sigma=1.0e-04  120 states: CS 0.69  glaeser_E3 0.081  L10 0.42  Iz_le_J 0.92  Jp_le_J 0.91  J_le_2 0.65  lemma4_first 0.0051  Rprime 0.61  E3 0.68  lemma4_second 0.0025  wrong_nolog 1.7  wrong_no_e3 0.01  wrong_J0LW 0.28  rem_over_Gamma 2.5e-06  quad 3.5e-10   | (sigma > sigma0: no claim)
+  flat      sigma=7.9e-10  120 states: CS 0.63  glaeser_E3 0.12  L10 0.43  Iz_le_J 0.84  Jp_le_J 0.94  J_le_2 0.8  lemma4_first 0.0056  Rprime 0.34  E3 0.55  lemma4_second 0.0023  wrong_nolog 1.7  wrong_no_e3 0.011  wrong_J0LW 0.52  rem_over_Gamma 1.8e-11  quad 4.8e-05   | sJg/((1-delta)Gamma) >= 1.3333, g/bound >= 52964484294976.8
+PASS  pendulum 1.0e-02: all lines of Lemma 4 hold on 120 states (largest ratio 0.975, at Iz_le_J)
+PASS  pendulum 1.0e-03: all lines of Lemma 4 hold on 120 states (largest ratio 0.96, at Iz_le_J)
+PASS  pendulum 4.1e-05: all lines of Lemma 4 hold on 120 states (largest ratio 0.984, at Iz_le_J)
+PASS  pendulum 4.1e-05: Theorem 5 conclusion on 120 states: sigma J g/((1-delta) Gamma) >= 1.33333, g/bound >= 137945.3
+PASS  pendulum 1.0e-06: all lines of Lemma 4 hold on 120 states (largest ratio 0.969, at Jp_le_J)
+PASS  pendulum 1.0e-06: Theorem 5 conclusion on 120 states: sigma J g/((1-delta) Gamma) >= 1.33333, g/bound >= 2811838.7
+PASS  flat 1.0e-02: all lines of Lemma 4 hold on 120 states (largest ratio 0.975, at Iz_le_J)
+PASS  flat 1.0e-04: all lines of Lemma 4 hold on 120 states (largest ratio 0.918, at Iz_le_J)
+PASS  flat 7.9e-10: all lines of Lemma 4 hold on 120 states (largest ratio 0.938, at Jp_le_J)
+PASS  flat 7.9e-10: Theorem 5 conclusion on 120 states: sigma J g/((1-delta) Gamma) >= 1.33333, g/bound >= 52964484294976.8
+PASS  power: Lemma 10 of L without the logarithm (Xi^2 <= I_z) is broken in the sweep (largest ratio 1.803)
+  J-family pendulum  sigma=4.1e-05 blob at the top    J/J0 =  1.050  |E2+R'|/Gamma = 6.51e-25  lemma4 (first, second) = (1.69e-20, 4.29e-21)  L10 0.00  sJg/((1-d)Gamma) = 1.33333  g/bound = 1269787.4
+  J-family pendulum  sigma=4.1e-05 comb at the top    J/J0 =  1.050  |E2+R'|/Gamma = 6.77e-16  lemma4 (first, second) = (7.31e-11, 4.47e-12)  L10 0.00  sJg/((1-d)Gamma) = 1.33333  g/bound = 1269763.9
+  J-family pendulum  sigma=4.1e-05 blob on the slope  J/J0 =  1.050  |E2+R'|/Gamma = 4.68e-12  lemma4 (first, second) = (4.25e-08, 3.08e-08)  L10 0.00  sJg/((1-d)Gamma) = 1.33333  g/bound = 1269787.4
+  J-family pendulum  sigma=4.1e-05 blob at the top    J/J0 =  1.300  |E2+R'|/Gamma = 1.63e-24  lemma4 (first, second) = (1.75e-20, 1.07e-20)  L10 0.00  sJg/((1-d)Gamma) = 1.33333  g/bound = 1269787.4
+  J-family pendulum  sigma=4.1e-05 comb at the top    J/J0 =  1.300  |E2+R'|/Gamma = 7.08e-16  lemma4 (first, second) = (7.42e-11, 4.67e-12)  L10 0.00  sJg/((1-d)Gamma) = 1.33333  g/bound = 1269763.8
+  J-family pendulum  sigma=4.1e-05 blob on the slope  J/J0 =  1.300  |E2+R'|/Gamma = 5.81e-12  lemma4 (first, second) = (5.33e-08, 3.83e-08)  L10 0.00  sJg/((1-d)Gamma) = 1.33333  g/bound = 1269787.4
+  J-family pendulum  sigma=4.1e-05 blob at the top    J/J0 =  2.000  |E2+R'|/Gamma = 4.31e-25  lemma4 (first, second) = (3.77e-21, 2.84e-21)  L10 0.00  sJg/((1-d)Gamma) = 1.33333  g/bound = 1269787.4
+  J-family pendulum  sigma=4.1e-05 comb at the top    J/J0 =  2.000  |E2+R'|/Gamma = 7.95e-16  lemma4 (first, second) = (7.67e-11, 5.25e-12)  L10 0.00  sJg/((1-d)Gamma) = 1.33333  g/bound = 1269763.6
+  J-family pendulum  sigma=4.1e-05 blob on the slope  J/J0 =  2.000  |E2+R'|/Gamma = 9.02e-12  lemma4 (first, second) = (8.41e-08, 5.95e-08)  L10 0.00  sJg/((1-d)Gamma) = 1.33333  g/bound = 1269787.4
+  J-family pendulum  sigma=4.1e-05 blob at the top    J/J0 =  4.000  |E2+R'|/Gamma = 4.60e-25  lemma4 (first, second) = (4.26e-22, 3.03e-21)  L10 0.00  sJg/((1-d)Gamma) = 1.33333  g/bound = 1269787.4
+  J-family pendulum  sigma=4.1e-05 comb at the top    J/J0 =  4.000  |E2+R'|/Gamma = 1.05e-15  lemma4 (first, second) = (8.29e-11, 6.93e-12)  L10 0.00  sJg/((1-d)Gamma) = 1.33333  g/bound = 1269763.2
+  J-family pendulum  sigma=4.1e-05 blob on the slope  J/J0 =  4.000  |E2+R'|/Gamma = 1.85e-11  lemma4 (first, second) = (1.78e-07, 1.22e-07)  L10 0.00  sJg/((1-d)Gamma) = 1.33333  g/bound = 1269787.4
+PASS  family J (J just above J0) pendulum sigma=4.1e-05: 12 states, J/J0 in [1.05, 4.00], lines of Lemma 4 and Theorem 5 hold
+  J-family pendulum  sigma=1.0e-02 blob at the top    J/J0 =  1.050  |E2+R'|/Gamma = 6.50e-21  lemma4 (first, second) = (1.11e-19, 1.51e-19)  L10 0.00  sJg/((1-d)Gamma) = 1.33333  g/bound = 3926.0
+  J-family pendulum  sigma=1.0e-02 comb at the top    J/J0 =  1.050  |E2+R'|/Gamma = 4.01e-11  lemma4 (first, second) = (1.77e-08, 9.30e-10)  L10 0.00  sJg/((1-d)Gamma) = 1.33333  g/bound = 3926.0
+  J-family pendulum  sigma=1.0e-02 blob on the slope  J/J0 =  1.050  |E2+R'|/Gamma = 1.14e-09  lemma4 (first, second) = (4.15e-08, 2.64e-08)  L10 0.00  sJg/((1-d)Gamma) = 1.33333  g/bound = 3926.0
+  J-family pendulum  sigma=1.0e-02 blob at the top    J/J0 =  2.000  |E2+R'|/Gamma = 1.96e-21  lemma4 (first, second) = (3.48e-19, 4.56e-20)  L10 0.00  sJg/((1-d)Gamma) = 1.33333  g/bound = 3926.0
+  J-family pendulum  sigma=1.0e-02 comb at the top    J/J0 =  2.000  |E2+R'|/Gamma = 4.71e-11  lemma4 (first, second) = (1.86e-08, 1.09e-09)  L10 0.00  sJg/((1-d)Gamma) = 1.33333  g/bound = 3926.0
+  J-family pendulum  sigma=1.0e-02 blob on the slope  J/J0 =  2.000  |E2+R'|/Gamma = 2.20e-09  lemma4 (first, second) = (8.20e-08, 5.10e-08)  L10 0.00  sJg/((1-d)Gamma) = 1.33333  g/bound = 3926.0
+PASS  family J (J just above J0) pendulum sigma=1.0e-02: 6 states, J/J0 in [1.05, 2.00], lines of Lemma 4 hold
+  J-family flat      sigma=7.9e-10 blob at the top    J/J0 =  1.050  |E2+R'|/Gamma = 5.05e-47  lemma4 (first, second) = (3.83e-38, 6.87e-39)  L10 0.00  sJg/((1-d)Gamma) = 1.33333  g/bound = 450547779393703.4
+  J-family flat      sigma=7.9e-10 comb at the top    J/J0 =  1.050  |E2+R'|/Gamma = 2.58e-41  lemma4 (first, second) = (1.23e-31, 3.52e-33)  L10 0.00  sJg/((1-d)Gamma) = 1.33333  g/bound = 450539515137662.2
+  J-family flat      sigma=7.9e-10 blob on the slope  J/J0 =  1.050  |E2+R'|/Gamma = 5.00e-18  lemma4 (first, second) = (9.41e-10, 6.81e-10)  L10 0.00  sJg/((1-d)Gamma) = 1.33333  g/bound = 450547779393704.8
+  J-family flat      sigma=7.9e-10 blob at the top    J/J0 =  2.000  |E2+R'|/Gamma = 3.04e-48  lemma4 (first, second) = (1.50e-38, 4.13e-40)  L10 0.00  sJg/((1-d)Gamma) = 1.33333  g/bound = 450547779393703.5
+  J-family flat      sigma=7.9e-10 comb at the top    J/J0 =  2.000  |E2+R'|/Gamma = 2.61e-41  lemma4 (first, second) = (1.26e-31, 3.55e-33)  L10 0.00  sJg/((1-d)Gamma) = 1.33333  g/bound = 450539507867716.3
+  J-family flat      sigma=7.9e-10 blob on the slope  J/J0 =  2.000  |E2+R'|/Gamma = 9.54e-18  lemma4 (first, second) = (1.83e-09, 1.30e-09)  L10 0.00  sJg/((1-d)Gamma) = 1.33333  g/bound = 450547779393705.9
+  J-family flat      sigma=7.9e-10 blob at the top    J/J0 =  4.000  |E2+R'|/Gamma = 1.21e-47  lemma4 (first, second) = (1.10e-38, 1.65e-39)  L10 0.00  sJg/((1-d)Gamma) = 1.33333  g/bound = 450547779393703.8
+  J-family flat      sigma=7.9e-10 comb at the top    J/J0 =  4.000  |E2+R'|/Gamma = 2.65e-41  lemma4 (first, second) = (1.29e-31, 3.61e-33)  L10 0.00  sJg/((1-d)Gamma) = 1.33333  g/bound = 450539492548109.9
+  J-family flat      sigma=7.9e-10 blob on the slope  J/J0 =  4.000  |E2+R'|/Gamma = 1.91e-17  lemma4 (first, second) = (3.76e-09, 2.60e-09)  L10 0.00  sJg/((1-d)Gamma) = 1.33333  g/bound = 450547779393708.4
+PASS  family J (J just above J0) flat sigma=7.9e-10: 9 states, J/J0 in [1.05, 4.00], lines of Lemma 4 and Theorem 5 hold
+  J-family flat      sigma=1.0e-02 blob at the top    J/J0 =  2.000  |E2+R'|/Gamma = 4.50e-22  lemma4 (first, second) = (5.06e-21, 3.06e-21)  L10 0.00  sJg/((1-d)Gamma) = 1.33333  g/bound = 69516.2
+  J-family flat      sigma=1.0e-02 comb at the top    J/J0 =  2.000  |E2+R'|/Gamma = 6.65e-13  lemma4 (first, second) = (2.53e-10, 4.52e-12)  L10 0.00  sJg/((1-d)Gamma) = 1.33333  g/bound = 69514.9
+  J-family flat      sigma=1.0e-02 blob on the slope  J/J0 =  2.000  |E2+R'|/Gamma = 1.21e-10  lemma4 (first, second) = (1.95e-09, 8.21e-10)  L10 0.00  sJg/((1-d)Gamma) = 1.33333  g/bound = 69516.2
+PASS  family J (J just above J0) flat sigma=1.0e-02: 3 states, J/J0 in [2.00, 2.00], lines of Lemma 4 hold
+ALL U6 CHECKS PASS (676 s)
