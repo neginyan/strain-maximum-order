@@ -1,0 +1,21 @@
+potential / weight                                        n      C2      G1     c1      P_n      c_n  omega_o        J0   sigma1    sigma0  sigma0(A)    c_tot        c     C'
+flat-top pendulum (n=4), psi = -V'                        4  2.5277  1.3767   1.00   2.1313  0.05668   0.7909  1.01e-05  9.9e-03   7.9e-10    1.2e-15  0.04251  0.02496  2.643
+flat-top pendulum (n=4), psi = -V', delta = 1/2           4  2.5277  1.3767   1.00   2.1313  0.05668   0.7909  4.21e-05  9.9e-03   7.5e-09    1.0e-14  0.02834  0.01664  2.643
+flat-top pendulum (n=4), localised weight chi_4 (r=1)     4  2.4508  0.4562  71.14   2.0034  0.06024   0.7909  1.01e-05  2.8e-03   8.7e-10    1.3e-15  0.04518  0.02653  2.643
+order-6 pendulum (n=6), psi = -V'                         6  2.9913  1.5922   1.00   4.5145  0.02209   0.7080  1.31e-06  9.9e-03   1.3e-15    2.5e-24  0.01657  0.00910  2.643
+pendulum (n=2), main term of Theorem 3 of U3 (c_X)        2  2.0000  1.0000   1.00   1.3333  0.13629   0.8494  1.10e-04  9.9e-03   4.1e-05    2.2e-08  0.10222  0.06857  2.643
+pendulum (n=2), Theorem 13 of U3 at n = 2                 2  2.0000  1.0000   1.00   2.0000  0.11128   0.8494  1.10e-04  9.9e-03   3.3e-05    1.8e-08  0.08346  0.05599  2.643
+  all states, sigma <= sigma0:   g >= c_tot sigma^((n-2)/(n+2)) / Lambda^(n/(n+2)) >= c sigma^((n-2)/(n+2)) / (ln(1/sigma) + C')^(n/(n+2)),   c_tot = (1 - delta) c_n
+  sigma0: route B (remainder against the information, Lemma 4);  sigma0(A): route A (only the parts of U3: inside J < J_max <= J0)
+  outside states (Gamma >= Ko M4 sigma^2), sigma <= sigma1:   g >= omega_o c_n sigma^((n-2)/(n+2)) / Lambda^(n/(n+2))
+
+                                                                        c_top   asymptotic    upper (U-A)
+flat-top pendulum (n=4), psi = -V'                                          4      0.03937        1.19055    terrain: phi_max 2.6667  M4 2.6667  G3 1.7408
+flat-top pendulum (n=4), psi = -V', delta = 1/2                             4      0.03937        1.19055    terrain: phi_max 2.6667  M4 2.6667  G3 1.7408
+flat-top pendulum (n=4), localised weight chi_4 (r=1)                       4      0.03937        1.19055    terrain: phi_max 2.6667  M4 2.6667  G3 1.7408
+order-6 pendulum (n=6), psi = -V'                                          36      0.01551        1.37318    terrain: phi_max 3.2000  M4 4.8000  G3 2.5032
+pendulum (n=2), main term of Theorem 3 of U3 (c_X)                          1      0.12500        1.00000    terrain: phi_max 2.0000  M4 1.0000  G3 1.0000
+pendulum (n=2), Theorem 13 of U3 at n = 2                                   1      0.12500        1.00000    terrain: phi_max 2.0000  M4 1.0000  G3 1.0000
+  asymptotic:  liminf l^(n/(n+2)) sigma^(-(n-2)/(n+2)) inf g >= [nu/(64 q_n)]^(n/(n+2)) [c_top/(2 n!)]^(2/(n+2));   upper: inf g <= upper sigma^((n-2)/(n+2)) (Gaussian, Theorem U-A)
+  check: n = 2, nu = 1, c4 = 1 gives 0.125000 = 1/8
+ALL U5 CONSTANTS CERTIFIED

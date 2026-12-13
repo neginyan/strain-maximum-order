@@ -1,0 +1,248 @@
+== class_F2/u3_constants.py quick   [Thm 18 and Table 1 (n = 2): c_X and the constants of the class (F_2) examples, interval arithmetic]
+
+flat-top pendulum, n = 4:  Gamma/(sigma J) >= c_4 sigma^(1/3)/Lambda^(2/3),  c_4 = 0.05679  (P_4 = 2.1251, lambda_K = 0.4798);  outside {Gamma >= 100 M4 sigma^2}: g >= 0.04187 sigma^(1/3)/(2 l + ...)^(2/3)
+ALL U3 CONSTANTS CERTIFIED
+   OK  (1 s)
+== class_F2/check_u3.py quick   [Prop 16, Lemma 17, Thms 18, 20, 22 and the weights of Thm 10 on numbers (with deliberately wrong versions)]
+PASS  classical Lemma S:  E|st|^3 = E[|st| tr Ht] + E[st^T Ht st/|st|]  and  E|st|^3 <= (D + 1) sqrt(J), D = 2  (|st| has a cone at st = 0: the smoothed identity is the accurate test)  identity_defect=0.0005122  smoothed_identity_defect=7.7e-09  max_ratio_to_3_sqrtJ=0.8384
+PASS  exchange identity  E[st_a W_bb] = E[st_b Ht_ab]  (a = p, b = z; one integration by parts) and  E[Ht_ab^2] <= 3  identity_defect_over_sqrtJ=5.651e-17  max_E_Hab2_over_3=0.08261
+ALL U3 CHECKS PASS
+   OK  (55 s)
+== class_F2/u3_break.py    [Prop 12: removing the conditions of the class (phi_max >= 4, constant force, c_4 -> 0)]
+c4=0      sigma=1e-06: Gaussian floor 0.01191   sqrt(c4) = 0.00000   (3/4)(|c6| sigma)^(1/3) = 0.01191   [crossover c4 ~ (c6 sigma)^(2/3) = 2.5e-04]
+c4=0      sigma=1e-08: Gaussian floor 0.00256   sqrt(c4) = 0.00000   (3/4)(|c6| sigma)^(1/3) = 0.00256   [crossover c4 ~ (c6 sigma)^(2/3) = 1.2e-05]
+U3 BREAK ATTEMPTS DONE
+   OK  (10 s)
+== class_F2/u3_family.py quick   [Table 2, last row: comb minima over V_b follow sqrt(c_4)]
+b=+0.0000 c4=1 sig=1e-06  Gauss 1.00000  comb 0.51975  comb/(sqrt(c4) pendulum) 1.0000  g sqrt(l)/sqrt(c4) 1.932 | proved 0.01914  comb/proved 27.1  main-term ratio 23.1  rem/Gamma -5.3e-07  Gamma/(M4 sig^2) 7.87e+03
+b=+0.2500 c4=4 sig=1e-06  Gauss 2.00000  comb 1.09123  comb/(sqrt(c4) pendulum) 1.0498  g sqrt(l)/sqrt(c4) 2.028 | proved 0.03912  comb/proved 27.9  main-term ratio 23.7  rem/Gamma -1.0e-06  Gamma/(M4 sig^2) 5.03e+03
+b=-0.0625 c4=0.25 sig=1e-06  Gauss 0.50000  comb 0.24823  comb/(sqrt(c4) pendulum) 0.9552  g sqrt(l)/sqrt(c4) 1.845 | proved 0.00826  comb/proved 30.0  main-term ratio 24.3  rem/Gamma -2.8e-07  Gamma/(M4 sig^2) 1.37e+03
+   OK  (64 s)
+== order_n/u5_constants.py quick   [Thms 5, 6, 7, 10, Cor 9 and Table 1: c_n, J_0, sigma_0, c, C', asymptotic and Gaussian constants]
+  asymptotic:  liminf l^(n/(n+2)) sigma^(-(n-2)/(n+2)) inf g >= [nu/(64 q_n)]^(n/(n+2)) [c_top/(2 n!)]^(2/(n+2));   upper: inf g <= upper sigma^((n-2)/(n+2)) (Gaussian, Theorem U-A)
+  check: n = 2, nu = 1, c4 = 1 gives 0.125000 = 1/8
+ALL U5 CONSTANTS CERTIFIED
+   OK  (0 s)
+== order_n/check_u5.py quick   [Lemma 23, Thms 6, 7, 19, 22 and the formula of Thm 10 on numbers]
+PASS  upper side:  g(line Gaussian) <= C_n sigma^((n-2)/(n+2)) for the flat-top (C_4 = 1.1906) and the order-6 pendulum (C_6 = 1.3732), all sigma;  evaluator = closed form  max_ratio=1  evaluator_rel_dev=1.299e-13
+PASS  strong Glaeser on the flat top:  V'''^2 <= (16/sqrt6) phi^(3/2)  (sup attained at the top);  the general one V'''^2 <= 2 M4 phi has ratio <= 1;  C3 phi_max^(1/2) > 2 M4, so no gain in Theorem A as it stands  sup_ratio=6.532  C3=6.532  general_glaeser_ratio=0.5  C3_sqrt_phimax=10.67  two_M4=5.333
+ALL U5 CHECKS PASS
+   OK  (10 s)
+== order_n/u5_search.py quick   [Table 2: signed-comb searches on the flat top (numerical upper side)]
+inside attack sigma=1e-08: Gamma/(G sigma^2) = 0.998, J = 3.147e-04, J_max = 2.584e-01, J/J_max = 0.0012 (must be < 1), main-term ratio 819.7
+sextic1   sigma=1e-04  floor 0.0348118  U2 comb 0.024138 [stage U2: 0.024138]  D2s 0.0205768 (0.852 of U2 comb, 0.591 of floor; quad 2e-06)  norm 1.948  shape d 4.91 tv 0.032 Lv 273 Lt 1039 Lw 5139 s 0.9982  (15 s)
+U5 SEARCH DONE (82 s)
+   OK  (82 s)
+== independent_check/u6_constants.py quick   [Table 1 again with mpmath intervals; largest admissible sigma_0; C_n of Thm 7; identities of Cor 9]
+  pendulum, Theorem 13 at n = 2: c printed 0.05599 in U5, certified lower end 0.0559888 (rounded to nearest, not down)
+
+ALL U6 CONSTANT CHECKS PASS
+   OK  (20 s)
+== independent_check/u6_check.py quick   [Table 2: every line of Lemmas 20, 21, 23 on 840 random states; conclusion of Thm 5 at sigma_0]
+  J-family flat      sigma=7.9e-10 blob on the slope  J/J0 =  1.050  |E2+R'|/Gamma = 5.00e-18  lemma4 (first, second) = (9.41e-10, 6.81e-10)  L10 0.00  sJg/((1-d)Gamma) = 1.33333  g/bound = 450547779393704.8
+PASS  family J (J just above J0) flat sigma=7.9e-10: 2 states, J/J0 in [1.05, 1.05], lines of Lemma 4 and Theorem 5 hold
+ALL U6 CHECKS PASS (175 s)
+   OK  (175 s)
+== independent_check/u6_break.py quick   [Table 2: adversarial families and power checks at sigma_0 and at 1e-2]
+   (G: best of the random pre-screen 0.008344)
+G  lemma4  pendulum  sigma=1.0e-02    25 evals     0 s | lemma4 0.00975  CS 0.11  L10 0.19  R' 0.05  |E2+R'|/Gamma 0.000124  J/J0 5.64e+03  outside  g/bound 4466  sJg/((1-d)Gamma) 1.33350
+U6 BREAK DONE (67 s)
+   OK  (67 s)
+== log_upper/u9_certificate.py    [Thm 8, Cor 9, Table 1 (lower part): eta, delta_u, C_up, C'' in two interval arithmetics]
+   wide range 0 < sigma <= 6.320e-09 (rho1 = 1e-2): g(state) <= 2.3462 sigma^(4/8) / (ln(1/sigma) - 12.062)^(6/8),  delta_u = 0.3139, eta <= 0.13419;  Gaussian state: 1.3732 sigma^(4/8)
+   the two interval arithmetics agree
+CERTIFICATE PASS
+   OK  (0 s)
+== log_upper/u9_bound_check.py    [Table 2: every inequality of the proof of Thm 8 against the evaluator; wrong versions must fail]
+largest ratios (must be <= 1): main=0.99997752, J=0.99999627, g=0.99979326, eps=1.0, kap=1.0, A=0.99998765, P=0.99999177, Glow=0.74999599; smallest B/(sigma^2 k^2 I0/2) (must be >= 1 - 1e-900): 1.00000900344
+wrong versions (ratio > 1 means the wrong bound is broken): no background term 1.33288, no edge term 1.33288, no strain-deficit term 1.99932
+BOUND CHECK PASS
+   OK  (37 s)
+== log_upper/u9_bruteforce.py    [Table 2: the evaluator of the localized-ripple state against the definition of R (grid + FFT)]
+order6    sig=0.15 r=0.8 k=10.0 h=0.8 tilt=True: g(def)=2.473143166 g(formula)=2.473143207  rel diffs A=2.7e-08 B=6.1e-09 J=9.8e-09 Gamma=2.6e-08 g=1.6e-08
+flat      sig=0.08 r=0.35 k=20.0 h=1.0 tilt=False: g(def)=2.505715100 g(formula)=2.505715151  rel diffs A=2.6e-08 B=3.1e-09 J=5.4e-09 Gamma=2.6e-08 g=2.1e-08
+largest relative difference: 2.65e-08
+   OK  (61 s)
+== log_upper/u9_explore.py quick   [numerical: the construction of Thm 8, sigma = 1e-2 ... 1e-12]
+ 1e-10 | best | 4.058 1.53e-03 0.131 | 0.3546 0.1628 | 2.852e-06 0.9988 | 2.852e-06 -8.8e-16 | 2.9978  0.2077 | 3.80e-05
+ 1e-12 | gemi | 8.420 2.20e-04 0.007 | 0.0884 0.5110 | 1.146e-05 1.0000 | 1.146e-05 -2.0e-21 | 138.1274  8.3465 | 3.61e-08
+ 1e-12 | best | 5.242 4.68e-04 0.073 | 0.3539 0.1625 | 2.356e-07 0.9996 | 2.356e-07 -1.2e-18 | 2.8394  0.1716 | 4.59e-06
+   OK  (45 s)
+== log_upper/u9_power.py quick   [Table 2: tilt, edge term, outside the band; power check with wrong versions]
+   r exponent 3/(2(n+2))        59.54      327.6       1639       7998  3.858e+04
+   ripple along w           1.893e+06  1.152e+09  6.475e+11  3.487e+14  1.828e+17
+pendulum: growth of g sqrt(ln 1/sigma) from 1e-4 to 1e-12 for the broken versions: 8.9e+03, 604, 1.49e+04, 1.73e+08
+   OK  (108 s)
+== log_upper/u9_table.py quick   [Table 2 and Sec. 8: ripple states against the lower bounds, Gaussian states and comb searches]
+ flat     1e-10: 1.8109  1e-100: 1.0431   [K_up = 0.9828; delta_u at the last point: 1.0e-31]
+ order6   1e-10: 4.6695  1e-100: 1.5049   [K_up = 1.3732; delta_u at the last point: 3.5e-23]
+TABLE DONE
+   OK  (20 s)
+== log_upper/phase_errors_check.py    [App. D, Step 2: the itemized phase-average errors against C_Gamma and C_B]
+(3) cross term of B: coefficient 2*sqrt(2)/sqrt(pi) = 1.5958, inside C_B (its last term 2 sqrt((y^2+2)/pi) >= 1.5958)
+(4) l1-norm over all m of the Fourier coefficients of 1/(1+eps cos) is 1/(1-eps) <= M_eps: OK
+ERROR TERMS CHECK PASS
+   OK  (7 s)
+== log_upper/ground_state_check.py    [Sec. 9: the upper constant as the ground-state energy of a Schroedinger operator (numerical)]
+    n=4: Gaussian 0.858536, true 0.841610, the constant would drop by the factor 0.9803
+    n=6: Gaussian 1.026690, true 0.962660, the constant would drop by the factor 0.9376
+GROUND STATE CHECK DONE
+   OK  (4 s)
+
+== numbers printed in the paper against the script outputs (constants from this --quick run)
+where in the paper                                printed         computed  rule        result
+Thm n=2 / abstract: pendulum c                     0.0685       0.06857203  down        OK
+Thm n=2 / abstract: pendulum C'                     2.643       2.64259602  up          OK
+Thm n=2 / abstract: pendulum sigma_0              4.1e-05   4.19006946e-05  range       OK
+Thm n=2 / intro: factor 3.2 over c = 0.02106     0.067392       0.06857203  down        OK
+Cor 9(b): lower constant                            0.025      0.025006373  down        OK
+Cor 9(b): C'                                        2.643       2.64259602  up          OK
+Cor 9(b): sigma_0                                 7.9e-10   7.94232481e-10  range       OK
+After Cor 9: Gaussian constant C_4                 1.1906       1.19055079  up          OK
+After Cor 9: sigma_1 (outside part)                0.0099     0.0170882292  range       OK
+After Cor 9: omega_o                               0.7908      0.790871291  down        OK
+After Cor 9: main-term constant c_4               0.05677     0.0567781318  down        OK
+Cor 9(c): lower constant                           0.0091    0.00912581772  down        OK
+Cor 9(c): sigma_0                                 1.3e-15   1.37474465e-15  range       OK
+After Cor 9: Gaussian constant C_6                 1.3732        1.3731781  up          OK
+Table 1 pendulum: main-term constant              0.13629      0.136294863  down        OK
+Table 1 pendulum: J_0                             0.00011   0.000110480865  range       OK
+Table 1 pendulum: sigma_0                         4.1e-05   4.19006946e-05  range       OK
+Table 1 pendulum: c                               0.06857       0.06857203  down        OK
+Table 1 pendulum: asymptotic constant               0.125            0.125  down        OK
+Table 1 pendulum: Gaussian constant                     1                1  up          OK
+Table 1 pendulum: C' = 2.643                        2.643       2.64259602  up          OK
+Table 1 flat top (-V'): main-term constant        0.05677     0.0567781318  down        OK
+Table 1 flat top (-V'): J_0                      1.01e-05   1.01854224e-05  range       OK
+Table 1 flat top (-V'): sigma_0                   7.9e-10   7.94232481e-10  range       OK
+Table 1 flat top (-V'): c                           0.025      0.025006373  down        OK
+Table 1 flat top (-V'): asymptotic constant       0.03937     0.0393725328  down        OK
+Table 1 flat top (-V'): Gaussian constant          1.1906       1.19055079  up          OK
+Table 1 flat top (-V'): C' = 2.643                  2.643       2.64259602  up          OK
+Table 1 flat top (chi_4): main-term constant      0.06023     0.0602391434  down        OK
+Table 1 flat top (chi_4): J_0                    1.01e-05   1.01854224e-05  range       OK
+Table 1 flat top (chi_4): sigma_0                 8.7e-10   8.71371934e-10  range       OK
+Table 1 flat top (chi_4): c                       0.02653     0.0265306807  down        OK
+Table 1 flat top (chi_4): asymptotic constant      0.03937     0.0393725328  down        OK
+Table 1 flat top (chi_4): Gaussian constant        1.1906       1.19055079  up          OK
+Table 1 flat top (chi_4): C' = 2.643                2.643       2.64259602  up          OK
+Table 1 order 6: main-term constant               0.02214     0.0221462981  down        OK
+Table 1 order 6: J_0                             1.32e-06   1.32397909e-06  range       OK
+Table 1 order 6: sigma_0                          1.3e-15   1.37474465e-15  range       OK
+Table 1 order 6: c                                0.00912    0.00912581772  down        OK
+Table 1 order 6: asymptotic constant              0.01551      0.015510081  down        OK
+Table 1 order 6: Gaussian constant                 1.3732        1.3731781  up          OK
+Table 1 order 6: C' = 2.643                         2.643       2.64259602  up          OK
+Table 1 chi_4: sigma_1                             0.0028    0.00290759358  range       OK
+Table 1 flat top: C_2 (enclosure used)             2.5216       2.52005218  up          OK
+Table 1 flat top: G_1                              1.3732       1.37222298  up          OK
+Table 1 chi_4: C_2                                 2.4506        2.4505545  up          OK
+Table 1 chi_4: G_1                                 0.4562       0.45617799  up          OK
+Table 1 chi_4: c_1                                  71.14        60.464757  up          OK
+Table 1 order 6: C_2                               2.9811       2.97850484  up          OK
+Table 1 order 6: G_1                               1.5873       1.58597939  up          OK
+Sec 8: c_X closed form (pendulum)                0.136294      0.136294863  down        OK
+Sec 8: lambda_400                                 0.44625          0.44625  approx      OK
+Sec 8: bracket at J_0 (pendulum)                  0.24942      0.249415593  up          OK
+Sec 8: largest admissible sigma_0 (pendulum)     4.19e-05   4.19006946e-05  approx      OK
+Sec 8: largest admissible sigma_0 (flat top)     7.94e-10   7.94232481e-10  approx      OK
+Sec 8: largest admissible sigma_0 (order 6)      1.37e-15   1.37474465e-15  approx      OK
+Sec 8: left side of (s0) at 4.1e-5 (pendulum)       0.2464      0.246370067  sum_up      OK
+Proof: omega_o (pendulum)                           0.849      0.849449934  down        OK
+Proof: c (pendulum)                              0.068572       0.06857203  down        OK
+Proof: C' (pendulum)                               2.6426       2.64259602  up          OK
+Proof: c_4 main term (flat top)                  0.056778     0.0567781318  down        OK
+Proof: c (flat top)                              0.025006      0.025006373  down        OK
+Proof: omega_o (flat top)                         0.79087      0.790871291  down        OK
+Proof: c (order 6)                              0.0091258    0.00912581772  down        OK
+Table 2: largest ratio, CS                           0.71       0.70660792  approx      OK
+Table 2: largest ratio, glaeser_E3                   0.19      0.192881581  approx      OK
+Table 2: largest ratio, L10                          0.46      0.463284719  approx      OK
+Table 2: largest ratio, Iz_le_J                      0.98      0.984360565  approx      OK
+Table 2: largest ratio, Jp_le_J                      0.97      0.968905855  approx      OK
+Table 2: largest ratio, E3                           0.94      0.939991175  approx      OK
+Table 2: largest ratio, Rprime                       0.61      0.613683644  approx      OK
+Table 2: largest ratio, lemma4_first                0.019      0.018775806  approx      OK
+Table 2: number of random states                      840              840  approx      OK
+Table 2: power check, Lemma W without the logarithm          1.8       1.80273052  approx      OK
+Table 2: pendulum, largest remainder/Gamma at sigma_0      1.7e-05   1.70171723e-05  approx      OK
+Table 2: pendulum, smallest g over the bound at sigma_0           33       33.2071859  down        OK
+Table 2: flat top, largest remainder/Gamma at sigma_0      5.2e-11    5.1952012e-11  approx      OK
+Table 2: comb minima over the lower bound (smallest)           99       99.6737165  down        OK
+Table 2: comb minima over the lower bound (largest)          162        161.55443  up          OK
+Table 2: comb minima below the Gaussian bound (largest ratio)            1      0.905748061  up          OK
+Table 2: apparent power at the coarse end            0.42      0.416185315  approx      OK
+Table 2: apparent power at the fine end              0.39      0.385595925  approx      OK
+Table 2: search reaches the Gaussian optimum to        4e-05    4.1124714e-05  approx      OK
+Table 2: V_b, smallest ratio                         0.94      0.944305478  approx      OK
+Table 2: V_b, largest ratio                          1.07       1.06748284  approx      OK
+Table 2: V_b, comb over proved bound (smallest)           20       20.6701198  down        OK
+Sec 8 / Sec 9: remainder at most 0.26 % at sigma = 1e-2       0.0026    0.00253063004  up          OK
+Cor 9(a): range of the upper bound                4.1e-05        4.101e-05  range       OK
+Cor 9(a) / Table 1: C_up                           0.9521           0.9521  up          OK
+Cor 9(a) / Table 1: C''                             4.336            4.336  up          OK
+Cor 9(a) / Table 1: same form (+2.643)             1.4155           1.4155  up          OK
+Table 1 pendulum: eta_*                            0.0294          0.02938  up          OK
+Table 1 pendulum: delta_u                           0.068            0.068  up          OK
+Thm 11 / Table 1 pendulum: K_up                    0.7072           0.7072  up          OK
+Thm 11 / Table 1 pendulum: K_up/K_low                5.66             5.66  up          OK
+Sec 8 pendulum: delta from Theorem 22              0.2831           0.2831  up          OK
+Cor 9(a) wide: range                              0.00045        0.0004532  range       OK
+Cor 9(a) wide / Table 1: C_up                      1.1613           1.1613  up          OK
+Cor 9(a) wide / Table 1: C''                        4.655            4.655  up          OK
+Table 1 pendulum wide: eta_*                       0.1339          0.13385  up          OK
+Table 1 pendulum wide: delta_u                     0.1826           0.1826  up          OK
+Cor 9(b): range of the upper bound                7.9e-10        7.902e-10  range       OK
+Cor 9(b) / Table 1: C_up                           1.2117           1.2117  up          OK
+Cor 9(b) / Table 1: C''                             7.563            7.563  up          OK
+Cor 9(b) / Table 1: same form (+2.643)             1.7675           1.7675  up          OK
+Table 1 flat: eta_*                                0.0067           0.0067  up          OK
+Table 1 flat: delta_u                              0.0282           0.0282  up          OK
+Thm 11 / Table 1 flat: K_up                        0.9828           0.9828  up          OK
+Thm 11 / Table 1 flat: K_up/K_low                   24.97            24.97  up          OK
+Sec 8 flat: delta from Theorem 22                   0.186            0.186  up          OK
+Cor 9(b) wide: range                              4.1e-06        4.175e-06  range       OK
+Cor 9(b) wide / Table 1: C_up                      1.7815           1.7815  up          OK
+Cor 9(b) wide / Table 1: C''                        8.137            8.137  up          OK
+Table 1 flat wide: eta_*                           0.1759          0.17588  up          OK
+Table 1 flat wide: delta_u                         0.2943           0.2943  up          OK
+Cor 9(c): range of the upper bound                1.3e-15        1.302e-15  range       OK
+Cor 9(c) / Table 1: C_up                           1.5976           1.5976  up          OK
+Cor 9(c) / Table 1: C''                            11.458           11.458  up          OK
+Cor 9(c) / Table 1: same form (+2.643)             2.2919           2.2919  up          OK
+Table 1 order6: eta_*                              0.0021          0.00209  up          OK
+Table 1 order6: delta_u                            0.0126           0.0126  up          OK
+Thm 11 / Table 1 order6: K_up                      1.3732           1.3732  up          OK
+Thm 11 / Table 1 order6: K_up/K_low                 88.54            88.54  up          OK
+Sec 8 order6: delta from Theorem 22                0.1383           0.1383  up          OK
+Cor 9(c) wide: range                              6.3e-09         6.32e-09  range       OK
+Cor 9(c) wide / Table 1: C_up                      2.3462           2.3462  up          OK
+Cor 9(c) wide / Table 1: C''                       12.062           12.062  up          OK
+Table 1 order6 wide: eta_*                         0.1342          0.13419  up          OK
+Table 1 order6 wide: delta_u                       0.3139           0.3139  up          OK
+Abstract: pendulum upper constant 1.4155           1.4155           1.4155  up          OK
+Thm 11: K_low (flat top)                          0.03937          0.03937  down        OK
+Thm 11: K_low (order 6)                           0.01551          0.01551  down        OK
+Table 2: closed forms against the definition (largest relative difference)        3e-08   2.65272121e-08  up          OK
+Table 2: bound on Gamma/(sigma J), largest ratio      0.99998      0.999977524  approx      OK
+Table 2: wrong version without the background term         1.33          1.33288  approx      OK
+Table 2: wrong version without the edge term         1.33          1.33288  approx      OK
+Table 2: wrong version without the strain-deficit term            2          1.99932  approx      OK
+Table 2: ripple state at sigma_0, g                0.3597       0.35972725  approx      OK
+Table 2: ripple state at sigma_0, g over the lower bound         18.7        18.747857  approx      OK
+Table 2: ripple state at sigma_0, |sigma J g - Gamma|/Gamma      1.4e-05      1.35487e-05  approx      OK
+Table 2: power check, smallest growth factor          600       604.046243  down        OK
+Table 2: power check, largest growth factor         2e+08        173207460  up          OK
+Table 2: construction at sigma = 1e-4                 1.3           1.2985  approx      OK
+Table 2: construction at sigma = 1e-12               1.06             1.06  approx      OK
+Sec 8: ripple state on the flat top at 1e-10      8.7e-05     8.724858e-05  approx      OK
+Sec 8: comb minimum on the flat top at 1e-10     0.000133   0.000132917769  approx      OK
+Sec 8: |sigma J g - Gamma|/Gamma along the ripple states        6e-05      1.35487e-05  up          OK
+App D Step 2: C_Gamma over the sum of the items (smallest)          2.1       2.18874101  down        OK
+App D Step 2: C_B over the sum of the items (smallest)          1.2        1.2964707  down        OK
+Sec 9: pendulum, state over E0(H)/sigma at 1e-40       1.0107       1.01066656  approx      OK
+Sec 9: n = 4, factor of the anharmonic ground state         0.98       0.98028502  approx      OK
+Sec 9: n = 6, factor of the anharmonic ground state        0.938      0.937634496  approx      OK
+
+ALL CHECKS PASS (767 s)
+EXIT 0

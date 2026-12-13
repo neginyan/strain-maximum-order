@@ -1,0 +1,104 @@
+{
+ "flat-top pendulum: Theorem A (outside line), Theorem B (line before J <= J0), Lemma 10 of L, Lemma 4 (|E2| <= sigma sqrt(M4 e3 Gamma h_W(I_z)/2)), (E3), main term;  wrong: Xi^2 <= I_z fails (10 states)": {
+  "ok": true,
+  "outside": 0.012968873733662874,
+  "small_info": 0.023564197125273564,
+  "L10": 0.40984795051592643,
+  "lemma3": 0.013355544101483399,
+  "E3": 0.5518803189311342,
+  "main_min": 207.59166403183968,
+  "wrong_L10_without_log": 1.6526006962638073
+ },
+ "order-6 pendulum: Theorem A (outside line), Theorem B (line before J <= J0), Lemma 10 of L, Lemma 4 (|E2| <= sigma sqrt(M4 e3 Gamma h_W(I_z)/2)), (E3), main term;  wrong: Xi^2 <= I_z fails (10 states)": {
+  "ok": true,
+  "outside": 0.006113660285060114,
+  "small_info": 0.017724156729121265,
+  "L10": 0.5166015048212398,
+  "lemma3": 0.0065797338389192665,
+  "E3": 0.330109377469523,
+  "main_min": 1018.1154044965587,
+  "wrong_L10_without_log": 1.962634368751339
+ },
+ "flat-top pendulum: Theorem B on 5 broad states with J <= J0 = 1e-05:  |sigma J g - Gamma| <= delta Gamma": {
+  "ok": true,
+  "worst_relative_remainder": 8.919379821513112e-08,
+  "delta": 0.25,
+  "largest_J": 9.911188734446258e-06
+ },
+ "order-6 pendulum: Theorem B on 3 broad states with J <= J0 = 1.3e-06:  |sigma J g - Gamma| <= delta Gamma": {
+  "ok": true,
+  "worst_relative_remainder": 6.760416984714512e-10,
+  "delta": 0.25,
+  "largest_J": 1.0689522711562744e-07
+ },
+ "pendulum: Theorem B on 6 broad states with J <= J0 = 0.00011:  |sigma J g - Gamma| <= delta Gamma": {
+  "ok": true,
+  "worst_relative_remainder": 3.524330954925998e-07,
+  "delta": 0.25,
+  "largest_J": 1.0505089741094264e-05
+ },
+ "pendulum at sigma = 4.1e-05 = sigma0 (claimed: <= delta): largest |sigma J g - Gamma|/Gamma over 26 states (combs, Gaussians, mixtures)": {
+  "ok": true,
+  "worst_relative_remainder": 1.1298187666936147e-05,
+  "delta": 0.25,
+  "lemma3_ratio_on_combs": 0.0007287593552433494
+ },
+ "pendulum at sigma = 1.0e-02 (no claim; for comparison): largest |sigma J g - Gamma|/Gamma over 23 states (combs, Gaussians, mixtures)": {
+  "ok": true,
+  "worst_relative_remainder": 0.0017906110568638091,
+  "delta": 0.25,
+  "lemma3_ratio_on_combs": 0.00657835027006543
+ },
+ "flat-top pendulum at sigma = 7.9e-10 = sigma0 (claimed: <= delta): largest |sigma J g - Gamma|/Gamma over 24 states (combs, Gaussians, mixtures)": {
+  "ok": true,
+  "worst_relative_remainder": 6.393733160153273e-09,
+  "delta": 0.25,
+  "lemma3_ratio_on_combs": 1.5985904670791506e-10
+ },
+ "flat-top pendulum at sigma = 1.0e-02 (no claim; for comparison): largest |sigma J g - Gamma|/Gamma over 21 states (combs, Gaussians, mixtures)": {
+  "ok": true,
+  "worst_relative_remainder": 0.0007122475747467211,
+  "delta": 0.25,
+  "lemma3_ratio_on_combs": 0.0010793305354380679
+ },
+ "weights chi_n (r = 1):  flat top, chi_4: psi^2 <= 2.4506 phi^(1/2), 1 - psi' <= 71.14 phi, |psi| <= 0.4562;  order 6, chi_6: finite constants;  wrong: chi_2 on the flat top has no c1": {
+  "ok": true,
+  "C2_flat": 2.4505532471037923,
+  "c1_flat": 62.030319130125896,
+  "G1_flat": 0.45617799046810803,
+  "limit_C2_flat": 2.449489742783178,
+  "C2_ord6": 2.7270248438871563,
+  "c1_ord6": 515.6855526691036,
+  "G1_ord6": 0.5556720621934679,
+  "limit_C2_ord6": 2.7144176165949063,
+  "chi2_on_flat_top_sup": 3562072832.698819
+ },
+ "flat top with the localised weight chi_4: core identity (chi_4 is only C^1: the kink of psi'' at |z| = 1 limits the quadrature; the defect falls with the grid step), (E1_4), the other side, main term with c_4 = 0.06024": {
+  "ok": true,
+  "identity_defect": 8.998403171681975e-05,
+  "E1": 0.2396279865828039,
+  "other_side_min": 56.40136787754022,
+  "main_min": 195.66458297675374
+ },
+ "Corollary 8:  n = 2 gives sqrt(nu c4)/8;  n = 4 is proportional to c6^(1/3) (as the upper bound (3/4) c6^(1/3) of Theorem U-A)": {
+  "ok": true,
+  "n2": 0.125,
+  "n4_flat_top_pendulum": 0.0393725328092148,
+  "upper_constant_n4": 1.1905507889761495,
+  "ratio_upper_over_lower_n4": 30.238105197476944,
+  "n6_order6_pendulum": 0.015510080985034995
+ },
+ "upper side:  g(line Gaussian) <= C_n sigma^((n-2)/(n+2)) for the flat-top (C_4 = 1.1906) and the order-6 pendulum (C_6 = 1.3732), all sigma;  evaluator = closed form": {
+  "ok": true,
+  "max_ratio": 0.9999983755335881,
+  "evaluator_rel_dev": 1.2989609388114332e-13
+ },
+ "strong Glaeser on the flat top:  V'''^2 <= (16/sqrt6) phi^(3/2)  (sup attained at the top);  the general one V'''^2 <= 2 M4 phi has ratio <= 1;  C3 phi_max^(1/2) > 2 M4, so no gain in Theorem A as it stands": {
+  "ok": true,
+  "sup_ratio": 6.5319726309180055,
+  "C3": 6.531972647421809,
+  "general_glaeser_ratio": 0.5,
+  "C3_sqrt_phimax": 10.666666666666668,
+  "two_M4": 5.333333333333333
+ }
+}

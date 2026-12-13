@@ -1,0 +1,6 @@
+power check sigma=1e-03: one-tooth search from g = 103.2864 came down to 0.11863330; closed-form Gaussian floor 0.11862852 (rel 4.0e-05: the box stops the tooth at tv = 0.011 sigma; closed form at the found state 0.11863330)
+flat      sigma=1e-03  floor 0.118629  U2 comb 0.111902 [stage U2: 0.111902]  D2s 0.0891591 (0.797 of U2 comb, 0.752 of floor; quad 3e-06)  norm 2.037  shape d 5.30 tv 0.021 Lv 52 Lt 184 Lw 502 s 0.9997  | inside  g/proved 128.1  main 101.3  (19 s)
+flat      sigma=1e-05  floor 0.0256455  U2 comb 0.0143662 [stage U2: 0.0143662]  D2s 0.012738 (0.887 of U2 comb, 0.497 of floor; quad 3e-06)  norm 1.899  shape d 4.65 tv 0.010 Lv 911 Lt 3753 Lw 28485 s 0.9998  | inside  g/proved 113.6  main 89.9  (18 s)
+inside attack sigma=1e-08: Gamma/(G sigma^2) = 0.998, J = 3.147e-04, J_max = 2.584e-01, J/J_max = 0.0012 (must be < 1), main-term ratio 819.7
+sextic1   sigma=1e-04  floor 0.0348118  U2 comb 0.024138 [stage U2: 0.024138]  D2s 0.0205768 (0.852 of U2 comb, 0.591 of floor; quad 2e-06)  norm 1.948  shape d 4.91 tv 0.032 Lv 273 Lt 1039 Lw 5139 s 0.9982  (15 s)
+U5 SEARCH DONE (82 s)
